@@ -7,12 +7,12 @@
 <meta name="language" content="ro">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Servicii profesionale de plimbări câini în Chișinău. Plimbări individuale și în grup, sigure și de încredere. Programează acum!">
-<meta property="og:title" content="Plimbări Câini Chișinău">
+<meta property="og:title" content="Pawo · Plimbări câini în Chișinău">
 <meta property="og:description" content="Plimbări individuale și în grup, sigure și de încredere.">
 <meta property="og:image" content="https://gutovschivictor-source.github.io/PlimbariCaini/logo-câine.png">
 <meta property="og:url" content="https://gutovschivictor-source.github.io/PlimbariCaini/">
 <meta property="og:type" content="website">
-<title>Plimbări Câini Chișinău | Servicii Profesionale</title>
+<title>Pawo | Plimbări câini în Chișinău</title>
 <link rel="icon" href="logo-câine.png" type="image/png">
 <link rel="canonical" href="https://gutovschivictor-source.github.io/PlimbariCaini/">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
   box-shadow: 0 2px 0px rgba(255,255,255,.7);
   transition: all .25s cubic-bezier(.34,1.56,.64,1);
 }
-.qr-btn:hover { transform: scale(1.12); background: rgba(255,255,255,.4); }
+.qr-btn:hover { transform: translateY(2px); background: rgba(255,255,255,.4); box-shadow:none; }
 
 @media (max-width: 768px) {
   .qr-btn {
@@ -84,7 +84,6 @@
     top: 5rem;
   }
 }
-.qr-btn:hover { transform: scale(1.12);  }
 
 .qr-overlay {
   position: fixed; inset: 0; z-index: 99997;
@@ -262,7 +261,7 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
   text-decoration: none;
   transition: all .2s ease !important;
 }
-.nav-cta:hover { background:var(--hero-dark)!important; transform:translateY(-1px)!important; }
+.nav-cta:hover { background:var(--hero-dark)!important; transform:translateY(2px)!important; box-shadow:none!important; }
 
 .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; z-index:1001; }
 .hamburger span {
@@ -277,8 +276,8 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
 .hamburger.open span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
 
 /* ── MOBILE NAV ─────────────────────────── */
-.mobile-nav { position:fixed; inset:0; z-index:998; pointer-events:none; visibility:hidden; }
-.mobile-nav.open { visibility:visible; }.mobile-nav.open { pointer-events:all; }
+.mobile-nav { position:fixed; inset:0; z-index:998; pointer-events:none; visibility:hidden; transition:visibility 0s linear .45s; }  /* ascuns abia după ce coboară */
+.mobile-nav.open { visibility:visible; transition-delay:0s; }.mobile-nav.open { pointer-events:all; }
 .mobile-nav-backdrop {
   position:absolute; inset:0;
   background:rgba(20,10,0,0); backdrop-filter:blur(0); -webkit-backdrop-filter:blur(0);
@@ -331,7 +330,8 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
   text-decoration:none; padding:15px; border-radius:var(--r-md);
   box-shadow:inset 0 -2px 0px rgb(150 100 58 / 50%); transition:all .2s;
 }
-.mobile-nav-cta:active { transform:scale(.98); }
+.mobile-nav-cta:hover { box-shadow:none; transform:translateY(2px); }
+.mobile-nav-cta:active { transform: scale(.98); }
 .mobile-nav-footer { padding:0 32px 28px; display:flex; align-items:center; gap:8px; opacity:0; transform:translateY(6px); transition:opacity .3s, transform .3s; }
 .mobile-nav.open .mobile-nav-footer { opacity:1; transform:translateY(0); transition-delay:.36s; }
 .mobile-nav-footer-dot { width:7px; height:7px; background:#4ade80; border-radius:50%; animation:pulseDot 2s ease-in-out infinite; }
@@ -352,7 +352,7 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
 
 }
 
-.whatsapp-float:hover { transform: scale(1.1);background:#ffc595; }
+.whatsapp-float:hover { transform: translateY(2px); background:#ffc595; box-shadow:none; }
 .dogi-img { width:28px; filter:brightness(0) invert(1.2); }
 .dog-img  { width:18px; filter:invert(55%) sepia(60%) saturate(800%) hue-rotate(10deg) brightness(95%); }
 .dogg-img { width:18px; filter: invert(62%) sepia(28%) saturate(3559%) hue-rotate(342deg) brightness(87%) contrast(79%); }
@@ -397,6 +397,7 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
     animation: bf1 6s ease-in-out infinite reverse;
 }@keyframes bf1 { 0%,100%{transform:translateY(0) rotate(0);}50%{transform:translateY(-14px) rotate(4deg);} }
 @keyframes bf2 { 0%,100%{transform:translateY(0) rotate(0);}50%{transform:translateY(12px) rotate(-3deg);} }
+.hero::before, .hero .hero-blob { animation:none; }
 
 .hero-paw { position:absolute; pointer-events:none; opacity:.11; fill:var(--brown); }
 .hero-content { position:relative; z-index:2; }
@@ -452,7 +453,7 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
   content:''; position:absolute; top:0; left:-40%; width:25%; height:100%;
   background:rgba(255,255,255,.6); transform:skewX(-20deg); animation:shine 3.5s infinite;
 }
-.btn-primary:hover { transform:translateY(-3px) scale(1.02);  }
+.btn-primary:hover { transform:translateY(2px); box-shadow:none; }
 
 .btn-secondary {
     display: inline-flex;
@@ -472,7 +473,7 @@ nav.scrolled { padding:.7rem 3.5rem; box-shadow:0 8px 0px rgba(0,0,0,0.08); }
     letter-spacing: .01em;
     box-shadow: 0 2px 0px rgba(255 255 255);
 }
-.btn-secondary:hover { background:rgba(255,255,255,.28); transform:translateY(-2px); }
+.btn-secondary:hover { background:rgba(255,255,255,.28); transform:translateY(2px); box-shadow:none; }
 
 @keyframes shine { 0%{left:-40%;opacity:0;}8%{opacity:.7;}18%{left:130%;opacity:0;}100%{left:130%;opacity:0;} }
 
@@ -883,7 +884,7 @@ box-shadow: inset 0 -2px 0px rgba(255, 173, 89, .5);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   box-shadow: 0 4px 0 rgba(0,0,0,0.25);
 }
-.pkg-cta:hover { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,0.25); }
+.pkg-cta:hover { transform: translateY(4px); box-shadow: none; }
 .pkg-cta:active { transform: translateY(4px); box-shadow: none; }
 
 .card-gold { box-shadow: 0 8px 0 var(--hero-deep); }
@@ -937,6 +938,10 @@ box-shadow: inset 0 -2px 0px rgba(255, 173, 89, .5);
 .card-premium .pkg-ribbon-v {
   box-shadow: inset 0 2px 0px rgba(255,255,255,0.5), 0 -2px 0px var(--brown);
 }
+
+/* umbra vizibilă la agățătoarea pachetului premium */
+.card-premium .pkg-ribbon-knot,
+.card-premium .pkg-ribbon-v { box-shadow: inset 0 2px 0 rgba(255,255,255,0.5), 0 -2px 0 #1c1002; }
 
 .badge-best {
   position: absolute;
@@ -998,6 +1003,7 @@ box-shadow: inset 0 -2px 0px rgba(255, 173, 89, .5);
 #contact { background:var(--white); }
 .contact-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start; }
 .contact-left .section-sub { margin-bottom:2.5rem; }
+.contact-left .section-title { margin-bottom:2.5rem; }
 .contact-items { display:flex; flex-direction:column; gap:.9rem; }
 .contact-item {
   display:flex; align-items:center; gap:1rem; padding:1.05rem 1.4rem;
@@ -1027,7 +1033,7 @@ box-shadow: inset 0 -2px 0px rgba(255,173,89,.5);
     font-size: 1.5rem;
     font-weight: 900;
     color: #a0663a;
-    margin-bottom: .4rem;
+    margin-bottom: 1.8rem;
     letter-spacing: -.02em;
 }.booking-form p { font-size:.87rem; color:var(--gray); margin-bottom:1.8rem; font-weight:500; }
 .form-row { display:grid; grid-template-columns:1fr 1fr; gap:.85rem; margin-bottom:.85rem; }
@@ -1050,7 +1056,7 @@ box-shadow: inset 0 -2px 0px rgba(255,173,89,.5);
   box-shadow: inset 0 -2px 0px rgb(150 100 58 / 50%);
   transition:all .25s cubic-bezier(.34,1.56,.64,1); letter-spacing:.01em;
 }
-.form-submit:hover { transform:translateY(2px); background:#ffc595; }
+.form-submit:hover { transform:translateY(2px); background:#ffc595; box-shadow:none; }
 .form-submit:active { transform:translateY(3px); }
 
 .form-success { display:none; text-align:center; padding:2rem; }
@@ -1073,12 +1079,8 @@ footer {
 
 /* ── ANIMATIONS ─────────────────────────── */
 @keyframes fadeUp { from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);} }
-.reveal { opacity:0; transform:translateY(26px); transition:opacity .65s ease, transform .8s ease; }
+.reveal { opacity:0; transform:translateY(26px); transition:opacity .6s ease, transform .7s ease; transition-delay:var(--rd,0s); }
 .reveal.visible { opacity:1; transform:translateY(0); }
-.reveal-delay-1 { transition-delay:.1s; }
-.reveal-delay-2 { transition-delay:.2s; }
-.reveal-delay-3 { transition-delay:.3s; }
-.reveal-delay-4 { transition-delay:.4s; }
 
 /* ── RESPONSIVE ─────────────────────────── */
 @media (max-width:1024px) {
@@ -1114,8 +1116,218 @@ footer {
 @media (prefers-reduced-motion:reduce) { *{animation:none!important;transition:none!important;} }
 
 </style>
+<style>
+/* Etape în zigzag */
+.steps-row { grid-template-columns:repeat(4,1fr); gap:0; align-items:start; }
+.steps-row::before { display:none; }
+.step-item { position:relative; }
+.step-item:nth-of-type(even) { margin-top:44px; }
+.step-trail { position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none; }
+.step-trail .trail { fill:none; stroke:rgba(255,255,255,.75); stroke-width:2.5; stroke-dasharray:6 10; stroke-linecap:round; }
+@media (max-width:768px) {
+  /* cercurile în mijloc, alternând ușor stânga / dreapta */
+  .steps-row { grid-template-columns:1fr; row-gap:3rem; max-width:320px; margin-inline:auto; }
+  .step-item { padding:0; left:-48px; }
+  .step-item:nth-of-type(even) { margin-top:0; left:48px; }
+  .step-item .step-num { margin-bottom:.7rem; }
+  .step-item h3 { margin:0; }
+}
+/* etape mai mari */
+.step-num, .step-item:hover .step-num { width:60px; height:60px; font-size:1.6rem; }
+.step-item h3 { font-size:1.12rem; line-height:1.3; }
+@media (max-width:768px) {
+  .steps-row { row-gap:3.4rem; }
+  .step-item { left:-56px; }
+  .step-item:nth-of-type(even) { left:56px; }
+}
+@media (max-width:360px) {
+  .step-item { left:-40px; }
+  .step-item:nth-of-type(even) { left:40px; }
+}
+/* coroana de la ultima etapă: baza stă în interiorul cercului */
+.step-item:nth-of-type(4) .step-num::after {
+  content:''; position:absolute; width:28px; height:19px; left:29px; top:-8px;
+  transform:rotate(25deg); pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 19'%3E%3Cpath d='M5 16 3 6l6 4 5-7 5 7 6-4-2 10z' fill='%23fff' stroke='%23fff' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+/* oasele: se pot apăsa, fără zona albastră a browserului */
+.os-mobile, .os-mobile * {
+  -webkit-tap-highlight-color:transparent; -webkit-touch-callout:none;
+  -webkit-user-select:none; user-select:none; outline:none;
+}
+/* iconițe la beneficiile pachetelor */
+.pkg-features li { display:flex; align-items:center; gap:.6rem; text-align:left; }
+.pkg-features li::before { display:none; }
+.pkg-ico { width:20px; height:20px; flex:0 0 20px; fill:none; stroke:currentColor; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+/* formularul, în stilul cardurilor din site */
+.booking-form { position:relative; isolation:isolate; background:#e8924a; border:4px solid var(--hero); border-radius:26px; padding:2.2rem 1.6rem; box-shadow:0 8px 0 #c97435; }
+.booking-form::before { content:''; position:absolute; inset:9px; border:2px dashed rgba(255,255,255,.55); border-radius:18px; pointer-events:none; z-index:-1; }
+.booking-form h3 { color:var(--white); text-align:center; }
+.booking-form .form-group label { color:var(--white); }
+.booking-form .form-group input, .booking-form .form-group select, .booking-form .form-group textarea { background:var(--white); border:2px solid transparent; border-radius:16px; box-shadow:0 3px 0 rgba(74,44,10,.22); color:#4a2c0a; }
+.booking-form .form-group input:focus, .booking-form .form-group select:focus, .booking-form .form-group textarea:focus { border-color:#4a2c0a; outline:none; }
+.booking-form .form-submit { width:100%; background:var(--white); color:#c97435; border-radius:50px; box-shadow:0 4px 0 rgba(74,44,10,.35); text-transform:uppercase; letter-spacing:.08em; }
+.booking-form .form-submit:hover { background:#fff4e8; box-shadow:0 2px 0 rgba(74,44,10,.35); }
+.booking-form .form-submit #fs-icon svg { fill:#c97435; }
+.booking-form .form-success h4, .booking-form .form-success p { color:var(--white); }
+/* alegerea duratei */
+.durate { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin-top:.6rem; border:2px solid transparent; border-radius:20px; outline:none; }
+.booking-form .form-group label.durata { position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; gap:.15rem; padding:1rem .5rem .8rem; border-radius:18px; cursor:pointer; text-transform:none; letter-spacing:0; -webkit-tap-highlight-color:transparent; transition:transform .2s; }
+.booking-form .durata input { position:absolute; opacity:0; width:1px; height:1px; padding:0; box-shadow:none; }
+.durata strong { font-family:'Nunito',sans-serif; font-size:1.35rem; font-weight:900; }
+.durata span { font-size:.75rem; font-weight:600; }
+.durata b { font-size:1rem; font-weight:800; }
+.booking-form .form-group label.d30 { background:var(--white); color:#c97435; border:3px dashed #ffad59; box-shadow:0 4px 0 rgba(74,44,10,.25); }
+.booking-form .form-group label.d60 { background:#4a2c0a; color:var(--white); border:3px solid var(--hero); box-shadow:0 5px 0 #341f07; }
+.durata em { position:absolute; top:-11px; font-style:normal; font-size:.65rem; font-weight:800; text-transform:uppercase; letter-spacing:.08em; background:var(--hero); color:#4a2c0a; padding:.12rem .7rem; border-radius:50px; }
+.booking-form .form-group label.durata:has(input:checked) { transform:scale(1.04); outline:3px solid var(--white); outline-offset:2px; }
+.booking-form .form-group label.durata:has(input:focus-visible) { outline:3px solid #4a2c0a; outline-offset:2px; }
+/* pachetele trec peste marginea albă, până la marginea ecranului */
+@media (max-width:768px) {
+  .packages-scroll-wrapper { width:100vw; margin-inline:calc(50% - 50vw); overflow:visible; position:relative; z-index:5; }
+  .packages { padding-inline:1.5rem; scroll-padding-inline:1.5rem; padding-top:2.5rem; padding-bottom:1.5rem; }
+}
+/* iconițele din „Ce oferim” */
+.svc-icon svg { fill:none; stroke:var(--hero-deep); stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+@media (max-width:768px) {
+  .service-card.wide { align-items:flex-start; gap:0; }
+}
+/* bile în fundalul etapelor, ceva mai închise decât fundalul */
+#how { position:relative; overflow:hidden; isolation:isolate; }
+.how-bila { position:absolute; border-radius:50%; background:rgba(201,116,53,.15); pointer-events:none; z-index:-1; }
+@media (prefers-reduced-motion:reduce) { .how-bila { animation:none!important; } }
+.how-bila.b1 { width:200px; height:200px; top:90px; right:-90px; }
+.how-bila.b2 { width:150px; height:150px; top:250px; left:-80px; }
+.how-bila.b3 { width:210px; height:210px; top:420px; right:-110px; }
+.how-bila.b4 { width:230px; height:230px; bottom:-60px; left:-80px; }
+.how-bila.b5 { width:120px; height:120px; bottom:20px; right:-20px; }
+@media (min-width:769px) {
+  .how-bila.b1 { width:240px; height:240px; top:60px; right:-70px; }
+  .how-bila.b2 { width:170px; height:170px; top:110px; left:-60px; }
+  .how-bila.b3 { top:90px; right:32%; width:140px; height:140px; }
+  .how-bila.b4 { width:220px; height:220px; bottom:-100px; left:14%; }
+  .how-bila.b5 { width:180px; height:180px; bottom:-60px; right:14%; }
+}
+/* contact: doar formularul, centrat */
+#contact .contact-inner { display:block; max-width:560px; margin-inline:auto; }
+/* program și contacte în footer */
+.footer-program { display:flex; align-items:center; gap:.8rem; text-align:left; padding:.7rem 1.2rem; border-radius:18px; border:2px dashed rgba(255,173,89,.45); color:var(--white); }
+.footer-program strong { display:block; font-size:.95rem; }
+.footer-program div span { font-size:.78rem; opacity:.65; }
+.fp-dot { width:10px; height:10px; flex:0 0 10px; border-radius:50%; background:var(--hero); }
+.footer-program.deschis .fp-dot { background:#4ade80; animation:pulseDot 2s ease-in-out infinite; }
+.footer-social { display:flex; gap:.9rem; }
+.footer-social a { width:42px; height:42px; display:flex; align-items:center; justify-content:center; color:var(--hero); transition:transform .25s; }
+.footer-social a:hover { transform:translateY(-3px); }
+.footer-social svg { width:28px; height:28px; fill:currentColor; }
+/* pachete: lumini și umbre vectoriale, fără gradient sau blur */
+.pkg-card .pkg-box { box-shadow:0 10px 0 rgba(74,44,10,.14); }
+.pkg-card.card-gold .pkg-box { border-color:#ffad69; }
+.pkg-card.card-premium .pkg-box { border-color:var(--brown); }
+.pkg-card.card-gold .pkg-lid, .pkg-card.card-gold .pkg-body { background:#ffad69; }
+.pkg-card.card-premium .pkg-lid, .pkg-card.card-premium .pkg-body { background:var(--brown); }
+.pkg-card .pkg-lid { z-index:1; }
+.pkg-card.card-gold .pkg-lid { box-shadow:inset 0 5px 0 #ffd0a3, inset -10px 0 0 #ee9550, 0 6px 0 #e08540; }
+.pkg-card.card-premium .pkg-lid { box-shadow:inset 0 5px 0 #7a4f1f, inset -10px 0 0 #351f07, 0 6px 0 #2a1805; }
+.pkg-card.card-gold .pkg-body { box-shadow:inset -10px 0 0 #ee9550, inset 5px 0 0 #ffc791, inset 0 -8px 0 #ee9550; }
+.pkg-card.card-premium .pkg-body { box-shadow:inset -10px 0 0 #351f07, inset 5px 0 0 #6a4318, inset 0 -8px 0 #351f07; }
+/* două dungi de lumină, cu margini clare */
+.pkg-card .pkg-lid::before { content:''; position:absolute; top:5px; bottom:0; left:26px; width:44px; transform:skewX(-25deg); background:rgba(255,255,255,.16); box-shadow:58px 0 0 -14px rgba(255,255,255,.16); pointer-events:none; }
+.pkg-card .pkg-price-badge, .pkg-card .pkg-cta { box-shadow:0 3px 0 rgba(74,44,10,.3); }
+.pkg-card .pkg-price-badge::before { background:rgba(255,255,255,.14); }
+.pkg-card .pkg-cta:hover, .pkg-card .pkg-cta:active { transform:translateY(3px); box-shadow:none; }
+.pkg-card .pkg-name, .pkg-card .pkg-features li, .pkg-card .pkg-sub, .pkg-card .pkg-price-label { text-shadow:0 2px 0 rgba(74,44,10,.4); }
+.pkg-card .pkg-sub, .pkg-card .pkg-price-label { opacity:1; color:#ffe9cc; }
+.pkg-card .pkg-ico { filter:drop-shadow(0 2px 0 rgba(74,44,10,.4)); }
+/* unele umbre mai transparente, tot cu margini clare */
+.pkg-card.card-gold .pkg-body { box-shadow:inset -18px 0 0 rgba(201,100,30,.2), inset -8px 0 0 rgba(201,100,30,.3), inset 5px 0 0 rgba(255,255,255,.28), inset 0 -16px 0 rgba(201,100,30,.18), inset 0 -7px 0 #ee9550; }
+.pkg-card.card-premium .pkg-body { box-shadow:inset -18px 0 0 rgba(0,0,0,.12), inset -8px 0 0 rgba(0,0,0,.18), inset 5px 0 0 rgba(255,255,255,.13), inset 0 -16px 0 rgba(0,0,0,.12), inset 0 -7px 0 #351f07; }
+.pkg-card.card-gold .pkg-lid { box-shadow:inset 0 5px 0 rgba(255,255,255,.4), inset -10px 0 0 rgba(201,100,30,.3), 0 6px 0 #e08540; }
+.pkg-card.card-premium .pkg-lid { box-shadow:inset 0 5px 0 rgba(255,255,255,.2), inset -10px 0 0 rgba(0,0,0,.2), 0 6px 0 #2a1805; }
+/* umbra de sub capac, transparentă */
+.pkg-card.card-gold .pkg-lid { box-shadow:inset 0 5px 0 rgba(255,255,255,.4), inset -10px 0 0 rgba(201,100,30,.3), 0 7px 0 rgba(150,70,10,.2); }
+.pkg-card.card-premium .pkg-lid { box-shadow:inset 0 5px 0 rgba(255,255,255,.2), inset -10px 0 0 rgba(0,0,0,.2), 0 7px 0 rgba(0,0,0,.2); }
+/* ambele raze de lumină au aceeași lungime */
+.pkg-card .pkg-lid::before { width:74px; box-shadow:none; background:linear-gradient(90deg, rgba(255,255,255,.16) 0 44px, transparent 44px 58px, rgba(255,255,255,.16) 58px 74px); }
+/* rază de umbră lată în colțul din dreapta jos */
+.pkg-card .pkg-body { overflow:hidden; isolation:isolate; }
+.pkg-card .pkg-body::after { content:''; position:absolute; right:0; bottom:0; width:130px; height:270px; clip-path:polygon(100% 0, 100% 100%, 0 100%); background:rgba(150,70,10,.17); pointer-events:none; z-index:-1; }
+.pkg-card.card-premium .pkg-body::after { background:rgba(0,0,0,.18); }
+/* umbră mai închisă sub butonul de preț */
+.pkg-card.card-gold .pkg-price-badge { box-shadow:0 5px 0 rgba(90,40,5,.75); }
+.pkg-card.card-premium .pkg-price-badge { box-shadow:0 5px 0 rgba(0,0,0,.6); }
+/* butonul QR */
+/* apariție în stil iOS pe hero */
+@keyframes iosReveal { from { opacity:0; translate:0 28px; scale:.94; filter:blur(14px); } to { opacity:1; translate:0 0; scale:1; filter:blur(0); } }
+.hero .hero-badge, .hero h1, .hero .hero-buttons, .hero .hero-visual, .hero .stat-chip { animation:iosReveal 1s cubic-bezier(.22,1,.36,1) both; }
+.hero .hero-badge { animation-delay:.1s; }
+.hero h1 { animation-delay:.25s; }
+.hero .hero-buttons { animation-delay:.45s; }
+.hero .hero-visual { animation-delay:.6s; }
+.hero .stat-chip:nth-child(1) { animation-delay:.75s; }
+.hero .stat-chip:nth-child(2) { animation-delay:.85s; }
+.hero .stat-chip:nth-child(3) { animation-delay:.95s; }
+.hero .stat-chip:nth-child(4) { animation-delay:1.05s; }
+@media (prefers-reduced-motion:reduce) { .hero .hero-badge, .hero h1, .hero .hero-buttons, .hero .hero-visual, .hero .stat-chip { animation:none!important; } }
+/* aceeași apariție iOS în tot site-ul */
+.reveal { opacity:0; transform:translateY(28px); scale:.95; filter:blur(12px); transition:opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1), scale .9s cubic-bezier(.22,1,.36,1), filter .9s cubic-bezier(.22,1,.36,1); transition-delay:var(--rd,0s); }
+.reveal.visible { opacity:1; transform:translateY(0); scale:1; filter:none; }
+@media (prefers-reduced-motion:reduce) { .reveal { opacity:1; transform:none; scale:1; filter:none; transition:none; } }
+/* bilele din „Cum funcționează” stau pe loc */
+.how-bila { animation:none!important; }
+/* footer minimalist */
+footer { flex-direction:column; justify-content:center; text-align:center; gap:1rem; padding:2rem 1.5rem; box-shadow:none; }
+.footer-links, .footer-logo .logo-circle { display:none; }
+.footer-logo { font-size:.95rem; }
+.footer-program { border:0; padding:0; gap:.5rem; }
+.footer-program strong { font-size:.82rem; font-weight:600; }
+.footer-program div span { display:block; font-size:.72rem; opacity:.45; }
+.fp-dot { width:7px; height:7px; flex-basis:7px; }
+.footer-social { gap:.4rem; }
+.footer-social a { width:38px; height:38px; }
+.footer-social svg { width:19px; height:19px; }
+.footer-copy { font-size:.7rem; }
+/* și mai simplu: iconițe, stare, copyright */
+footer { gap:1rem; padding:2rem 1.5rem; }
+.footer-logo, .footer-program div span { display:none; }
+.footer-program strong { font-size:.75rem; font-weight:500; opacity:.6; }
+.fp-dot { width:6px; height:6px; flex-basis:6px; }
+.footer-social svg { width:17px; height:17px; }
+.footer-social a { width:38px; height:38px; }
+.footer-copy { font-size:.66rem; }
+/* footer în stilul pachetelor, pe toată lățimea */
+footer { position:relative; isolation:isolate; margin:0; gap:.7rem; padding:4.4rem 1.5rem 1.6rem; border-radius:24px 24px 0 0; background:#4a2c0a; box-shadow:inset -10px 0 0 rgba(0,0,0,.18), inset 5px 0 0 rgba(255,255,255,.12); }
+/* colț de umbră, ca la carduri */
+footer { background-image:linear-gradient(295deg, rgba(0,0,0,.18) 0 90px, transparent 90px); }
+/* capacul cu cele două raze de lumină */
+footer::before { content:''; position:absolute; top:0; left:0; right:0; height:40px; border-radius:24px 24px 16px 16px; background-color:#4a2c0a; background-image:linear-gradient(115deg, transparent 0 40px, rgba(255,255,255,.16) 40px 80px, transparent 80px 93px, rgba(255,255,255,.16) 93px 108px, transparent 108px); box-shadow:inset 0 5px 0 rgba(255,255,255,.2), inset -10px 0 0 rgba(0,0,0,.2), 0 7px 0 rgba(0,0,0,.22); z-index:-1; }
+/* cusătura punctată */
+footer::after { content:''; position:absolute; inset:56px 16px 10px; border:2px dashed rgba(255,255,255,.28); border-radius:16px; pointer-events:none; z-index:-1; }
+footer .footer-copy { color:rgba(255,255,255,.45); }
+/* footer plat: fără umbre de volum, doar razele */
+footer { box-shadow:none; }
+footer::before { box-shadow:none; background-color:#5a370f; }
+/* fără capac și fără cusătură; razele stau direct pe fundal */
+footer::before, footer::after { display:none; }
+footer { padding:2rem 1.5rem; background-image:linear-gradient(115deg, transparent 0 40px, rgba(255,255,255,.07) 40px 80px, transparent 80px 93px, rgba(255,255,255,.07) 93px 108px, transparent 108px), linear-gradient(295deg, rgba(0,0,0,.18) 0 90px, transparent 90px); }
+/* secțiunea albă se termină rotunjit peste footer */
+footer { border-radius:0; padding-top:4rem; }
+footer::before { display:block; top:0; left:0; right:0; height:32px; background:#fff; border-radius:0 0 32px 32px; box-shadow:none; z-index:0; }
+/* umbra plată, semitransparentă, a chenarului alb */
+footer::before { box-shadow:0 8px 0 rgba(0,0,0,.2); }
+/* footerul e deja fixat jos; conținutul alunecă de pe el la derulare */
+.pagina { position:relative; z-index:1; background:#fdf8f4; border-radius:0 0 32px 32px; box-shadow:0 8px 0 rgba(0,0,0,.2); }
+#contact { border-radius:0 0 32px 32px; }
+footer { position:sticky; bottom:0; z-index:0; margin-top:-32px; }
+footer::before { display:none; }
+/* formularul, predominant #ffad69 */
+.booking-form { background:#ffad69; border-color:#ffad69; box-shadow:0 8px 0 rgba(150,70,10,.3); }
+.booking-form .durata em { background:var(--white); }
+</style>
+<script>try{if(localStorage.getItem('iarna')==='off')document.documentElement.classList.add('fara-iarna')}catch(e){}</script>
 </head>
 <body>
+<main class="pagina">
 
 
 <!-- MOBILE NAV -->
@@ -1139,7 +1351,7 @@ footer {
 <nav id="navbar">
   <a href="#hero" class="nav-logo">
     <div class="logo-circle"><img src="logo-câine.png" alt="Logo"></div>
-    <span>Plimbări Câini</span>
+    <span>Pawo</span>
   </a>
   <ul class="nav-links">
     <li><a href="#services">Servicii</a></li>
@@ -1148,6 +1360,9 @@ footer {
     <li><a href="#contact">Contact</a></li>
     <li><a href="#rezerva" class="nav-cta">Rezervă acum</a></li>
   </ul>
+  <button type="button" class="iarna-switch" id="iarnaSwitch" role="switch" aria-checked="true" aria-label="Tematica de iarnă" title="Tematica de iarnă">
+    <span class="iarna-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="ic-fulg"><path transform="rotate(0 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/><path transform="rotate(60 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/><path transform="rotate(120 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/><path transform="rotate(180 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/><path transform="rotate(240 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/><path transform="rotate(300 12 12)" d="M12 12V3M9.7 4.200 12 6.500l2.300-2.300"/></g><g class="ic-laba"><circle cx="4.600" cy="10.500" r="2.100"/><circle cx="9" cy="6" r="2.300"/><circle cx="15" cy="6" r="2.300"/><circle cx="19.400" cy="10.500" r="2.100"/><path d="M12 11c3 0 6 4.500 6 7 0 3-3.500 2.500-6 1.500-2.500 1-6 1.500-6-1.500 0-2.500 3-7 6-7Z"/></g></svg></span>
+  </button>
   <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
     <span></span><span></span><span></span>
   </div>
@@ -1155,17 +1370,28 @@ footer {
 
 <!-- HERO -->
 <section class="hero" id="hero">
+<!-- lopată înfiptă în troianul din hero: stă între stratul de zăpadă din spate și cel din față -->
+<style>
+.hero .lopata-iarna{position:absolute;left:70px;bottom:-20px;width:100px;height:154px;z-index:2;pointer-events:none}
+@media (max-width:768px){.hero .lopata-iarna{left:40px;bottom:-15px;width:78px;height:120px}}
+</style>
+<svg class="lopata-iarna" viewBox="14 0 110 170" aria-hidden="true">
+  <g transform="rotate(-14 75 150)">
+    <!-- 1. mâner în D -->
+    <path d="M75 44 61 30V17h28v13Z" fill="none" stroke="#a4622f" stroke-width="8" stroke-linejoin="round"/>
+    <!-- 2. coadă -->
+    <rect x="70" y="40" width="10" height="66" fill="#a4622f"/>
+    <!-- 3. prindere -->
+    <path d="M68 96h14l4 18H64Z" fill="#ffe6d2" stroke="#a4622f" stroke-width="3" stroke-linejoin="round"/>
+    <!-- 4. cupă cu margine și nervuri -->
+    <path d="M52 112h46q6 0 6 6v40q0 6-6 6H52q-6 0-6-6v-40q0-6 6-6Z" fill="#a4622f"/>
+    <rect x="46" y="116" width="58" height="6" rx="3" fill="#ffe6d2"/>
+    <path d="M60 130v26M75 130v26M90 130v26" stroke="#ffdcc0" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
 <!-- QR Button -->
 <button class="qr-btn" onclick="toggleQR()" title="QR Code site">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-    <rect x="3" y="3" width="7" height="7" rx="1"/>
-    <rect x="14" y="3" width="7" height="7" rx="1"/>
-    <rect x="3" y="14" width="7" height="7" rx="1"/>
-    <rect x="5" y="5" width="3" height="3" fill="currentColor" stroke="none"/>
-    <rect x="16" y="5" width="3" height="3" fill="currentColor" stroke="none"/>
-    <rect x="5" y="16" width="3" height="3" fill="currentColor" stroke="none"/>
-    <circle cx="17.5" cy="17.5" r="4" fill="currentColor" stroke="none"/>
-  </svg>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="15.5" y="15.5" width="4" height="4" rx="1" fill="currentColor"/></svg>
 </button>
 
 <!-- QR Modal -->
@@ -1188,11 +1414,9 @@ footer {
  
   <div class="hero-content">
     <div class="hero-badge">Disponibil în Chișinău</div>
-    <h1>Câinele tău merită<br><em>cele mai bune</em> plimbări</h1>
-    <p class="hero-desc">Grijă reală, joacă și siguranță — chiar și când tu nu ai timp. Plimbări individuale și în grup, cu atenție personalizată.</p>
+    <h1>O plimbare, și e<br><em>cel mai fericit</em> câine</h1>
     <div class="hero-buttons">
-      <a href="#rezerva" class="btn-primary">Rezervă acum</a>
-      <a href="#services" class="btn-secondary">Descoperă serviciile</a>
+      <span class="cu-zapada"><a href="#rezerva" class="btn-primary">Rezervă acum</a></span>
     </div>
   </div>
 
@@ -1213,6 +1437,248 @@ footer {
   </div>
 
   <div class="scroll-indicator"><div class="scroll-line"></div></div>
+<div class="os-mobile" id="osAscuns" style="position:absolute; top:var(--os-sus, 40px); right:52px; pointer-events:none; z-index:10; transform:rotate(-10deg); transform-origin:top center;">
+  <svg style="transform:rotate(95deg)" width="30" height="76" viewBox="0 0 30 76" xmlns="http://www.w3.org/2000/svg">
+    <g fill="white">
+      <rect x="10" y="12" width="10" height="52" rx="3"/>
+      <circle cx="7" cy="12" r="7"/>
+      <circle cx="23" cy="12" r="7"/>
+      <circle cx="7" cy="64" r="7"/>
+      <circle cx="23" cy="64" r="7"/>
+    </g>
+  </svg>
+</div>
+<script>/* osul stă pe jumătate sub bara de sus */
+document.getElementById('osAscuns').style.setProperty('--os-sus', (document.querySelector('nav').getBoundingClientRect().bottom - document.getElementById('hero').getBoundingClientRect().top - window.scrollY - 66) + 'px');
+// un singur os, în dreapta mijlocului
+document.getElementById('osAscuns').style.right = (document.getElementById('hero').clientWidth / 2 - 63) + 'px';
+</script>
+<svg class="unda" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55C120 43 240 43 360 55S600 67 720 55 960 43 1080 55 1320 67 1440 55V101H0Z"/></svg>
+<canvas id="ninsoare" aria-hidden="true"></canvas>
+<script>/* ninsoare lină în hero: vântul bate încet când într-o parte, când în alta */
+(function () {
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const c = document.getElementById('ninsoare'), g = c.getContext('2d'), hero = c.parentNode;
+  let w = 0, h = 0, fulgi = [], raf = 0, t0 = 0, vizibil = true;
+  const nou = y => ({ x: Math.random() * w, y, r: 1.2 + Math.random() * 2.6, faza: Math.random() * 6.28, a: .55 + Math.random() * .45, vx: 0, vy: 0,
+    cade: 10 + Math.random() * 26, amp: 4 + Math.random() * 18, ritm: .25 + Math.random() * .75, faza2: Math.random() * 6.28, oblic: Math.random() < .65, ung: .15 + Math.random() * .4, raza: .2 + Math.random() * .8, unghi: Math.random() * 6.28 });
+  let depus = 0;
+  let ceas = 0, sens = 0;                                // pentru furtună
+  let raf_ = { cand: 16, dur: 0, vx: 0, vy: 0 };          // rafală la moment aleatoriu
+  function masoara() {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    w = hero.clientWidth; h = hero.clientHeight;
+    c.width = w * d; c.height = h * d; g.setTransform(d, 0, 0, d, 0, 0);
+    const baza = Math.round(w * h / 6000);
+    fulgi = Array.from({ length: baza * 3 }, (_, i) => Object.assign(nou(Math.random() * h), { extra: i >= baza }));   // extra: doar în furtună
+  }
+  function pas(t) {
+    const dt = Math.min((t - t0) / 1000 || 0, .05); t0 = t;
+    const vant = Math.sin(t / 1000 * .23) * 11 + Math.sin(t / 1000 * .57 + 2) * 6;   // adiere lină, neregulată
+    g.clearRect(0, 0, w, h); g.fillStyle = '#fff';
+    // furtună: prima după 8 s, apoi la fiecare 38 s; durează 20 s
+    // 0–7 s vântul se întețește dintr-o parte, 6–13 s se adună în tornadă, ultimele 3,5 s se liniștește
+    ceas += dt;
+    const c3 = (ceas + 30) % 38;
+    const lin = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+    const iese = c3 < 20 ? lin((20 - c3) / 3.5) : 0;
+    const v = lin(c3 / 7) * iese;                          // vântul
+    const k = lin((c3 - 6) / 7) * iese;                    // tornada
+    const forta = Math.max(v, k);
+    if (forta === 0) sens = 0; else if (!sens) sens = Math.random() < .5 ? -1 : 1;   // direcția furtunii
+    // rafală: direcție, forță și moment la întâmplare, doar în afara tornadei
+    if (ceas > raf_.cand + raf_.dur) {
+      const dir = Math.random() < .5 ? -1 : 1;
+      raf_ = { cand: ceas + 6 + Math.random() * 16, dur: 8 + Math.random() * 4,
+        vx: dir * (260 + Math.random() * 120), vy: 0 };
+      raf_.vy = Math.abs(raf_.vx) * (.75 + Math.random() * .2);   // aproape oblic (~45°)
+    }
+    const faza_r = (ceas - raf_.cand) / raf_.dur;
+    const suflu = faza_r > 0 && faza_r < 1 ? Math.sin(Math.PI * faza_r) ** 2 * (1 - forta) : 0;
+    for (const f of fulgi) {
+      const u = t / 1000 * f.ritm;
+      f.y += (f.cade + f.r * 3 + Math.sin(u * 1.3 + f.faza2) * 4) * dt;   // cădere ușor plutită
+      f.x += (vant * (.4 + f.r / 4) + (Math.sin(u + f.faza) + .5 * Math.sin(u * 2.3 + f.faza2)) * f.amp) * dt;
+      f.x += f.vx * dt; f.y += f.vy * dt;               // impulsul dat de mână se stinge treptat
+      const frana = Math.exp(-2.2 * dt); f.vx *= frana; f.vy *= frana;
+      if (f.y < -40) f.y = -5;
+      if (f.y > h + 5) Object.assign(f, nou(-5));
+      f.x = (f.x + w) % w;
+      // fulgii în plus apar pe rând, pe măsură ce vântul se întețește
+      const plus = f.extra ? Math.min(1, Math.max(0, (Math.max(forta, suflu) - f.faza2 / 6.283 * .75) * 4)) : 1;
+      if (plus === 0) continue;
+      f.x = (f.x + w + sens * v * (1 - k) * (260 + f.r * 60) * dt) % w;   // vânt dintr-o parte, slăbește când se formează vârtejul
+      f.y += forta * 70 * dt;
+      f.x = (f.x + w + suflu * (f.oblic ? raf_.vx : Math.sign(raf_.vx) * Math.hypot(raf_.vx, raf_.vy) * Math.sin(f.ung)) * (.6 + f.r / 4) * dt) % w;
+      f.y += suflu * (f.oblic ? raf_.vy : Math.hypot(raf_.vx, raf_.vy) * Math.cos(f.ung)) * (.6 + f.r / 4) * dt;
+      let px = f.x, py = f.y, pr = f.r, pa = f.a * plus;
+      const kf = lin(k * 1.6 - f.faza / 6.283 * .6);      // fulgii intră în vârtej pe rând
+      if (kf > 0) {                                       // vârtej 3D în jurul axei verticale
+        f.unghi += dt * (9 - f.raza * 5) * kf * sens;
+        const R = f.raza * w * .5 * (1.25 - .3 * f.y / h); // pâlnie: mai lată sus
+        const z = Math.sin(f.unghi), p = 1 / (1 - z * .4);  // z = adâncime, p = perspectivă
+        const centru = w / 2 + Math.sin(ceas * 1.7) * w * .04 - sens * w * .25 * (1 - k);   // vârtejul vine din partea de unde bate vântul
+        px += (centru + Math.cos(f.unghi) * R - px) * kf;
+        const margine = Math.min(1, f.x / (w * .12), (w - f.x) / (w * .12));
+        pa *= 1 - (1 - margine) * Math.min(1, 4 * kf * (1 - kf));   // ascunde saltul de la margine
+        py += z * R * .2 * kf;
+        pr *= 1 + (p * 1.15 - 1) * kf;
+        pa *= 1 - (1 - z) * .25 * kf;                        // cei din spate sunt mai șterși
+      }
+      g.globalAlpha = pa; g.beginPath(); g.arc(px, py, pr, 0, 6.283); g.fill();
+    }
+    sari(dt);
+    acopera(dt);
+    troieneste(dt * (1 + 5 * Math.max(forta, suflu)));       // furtuna și vântul adună zăpada mai repede
+    depus = Math.min(1, depus + dt * (1 + 5 * Math.max(forta, suflu)) / 50);   // zăpada de pe chenar și buton
+    document.getElementById('hero').style.setProperty('--depus', depus.toFixed(3));
+    raf = requestAnimationFrame(pas);
+  }
+  // zăpada se adună: valul crește și se ondulează treptat
+  const DURATA = 150;                                   // secunde până la troianul maxim
+  const val = hero.querySelector('.unda'), forma = val.querySelector('path');
+  // x: poziția (0–1440), y: -1 = vârf de troian, 1 = adâncitură
+  const movile = [[0,.1],[230,-1.4],[520,.6],[700,-.1],[960,.9],[1200,-1],[1440,.2]].map(([x, y]) => ({ x, y }));
+  // din spate spre față: stratul închis, apoi stratul alb
+  const N = 181;                                        // puncte pe lățime
+  const gropi = new Array(N).fill(0);                   // adâncimea săpată, în px
+  const straturi = [
+    { scara: .9, decalaj: 3, culoare: '#ffdcc0', sapat: .75 }, // cu 10% mai jos, se scobește și el
+    { scara: 1,  decalaj: 0, sapat: 1 }
+  ];
+  const spate = val.cloneNode(false);                   // straturile din spate, sub săgeată
+  spate.classList.add('spate');
+  val.parentNode.insertBefore(spate, val);
+  straturi.forEach(s => {
+    if (!s.culoare) { s.el = forma; return; }
+    s.el = forma.cloneNode();
+    s.el.style.fill = s.culoare;
+    spate.appendChild(s.el);
+  });
+  let adunat = 0, desenat = -1, H = 34, A = 5;
+
+  // înălțimea dealului în punctul x (curbe netede între movile)
+  function relief(pct, x) {
+    let i = 1;
+    while (i < pct.length - 1 && pct[i].x < x) i++;
+    const u = pct[i - 1], m = pct[i];
+    let jos = 0, sus = 1, t = .5;
+    for (let k = 0; k < 14; k++) {
+      t = (jos + sus) / 2;
+      if (u.x + (m.x - u.x) * (1.5 * t - 1.5 * t * t + t * t * t) < x) jos = t; else sus = t;
+    }
+    return u.y + (m.y - u.y) * t * t * (3 - 2 * t);
+  }
+  const suprafata = s => {
+    const pct = movile.map((m, i) => ({ x: m.x, y: 100 - s.scara * (45 - movile[(i + s.decalaj) % movile.length].y * A) }));
+    return Array.from({ length: N }, (_, i) => relief(pct, i * 1440 / (N - 1)));
+  };
+  function deseneaza() {
+    let neted = gropi;                                  // netezim marginile gropilor
+    for (let k = 0; k < 4; k++)
+      neted = neted.map((v, i, a) => (a[Math.max(0, i - 3)] + a[Math.max(0, i - 1)] + v + a[Math.min(N - 1, i + 1)] + a[Math.min(N - 1, i + 3)]) / 5);
+    for (const s of straturi) {
+      const d = suprafata(s).map((y, i) => {
+        const loc = Math.max(1, 97 - y), g1 = neted[i] * s.sapat * 100 / H;   // fundul se rotunjește lin
+        return `${i ? 'L' : 'M'}${i * 1440 / (N - 1)} ${(y + loc * Math.tanh(g1 / loc)).toFixed(1)}`;
+      }).join('');
+      s.el.setAttribute('d', d + 'V101H0Z');
+    }
+  }
+  function troieneste(dt) {
+    adunat = Math.min(adunat + dt, DURATA);
+    const p = adunat / DURATA;
+    if (p - desenat < .001 && p < 1 || desenat === 1) return;   // redesenăm doar când se vede diferența
+    desenat = p;
+    H = 34 + 56 * p;                                    // înălțimea în px: 34 → 90
+    A = 5 + 13 * p;                                     // denivelarea
+    deseneaza();
+    val.style.height = spate.style.height = H + 'px';
+  }
+
+  // degetul scobește gropi rotunde în zăpadă și aruncă puțini bulgărași
+  let urma = null, bucati = [];
+  function sapa(x, y) {
+    const r = val.getBoundingClientRect(), RAZA = 24, ADANC = 22;
+    if (y < r.top - 25 || y > r.bottom + 10) { urma = null; return; }
+    const de = urma || { x, y }, pasi = Math.max(1, Math.ceil(Math.hypot(x - de.x, y - de.y) / 8));
+    const fata = suprafata(straturi[1]), rc = c.getBoundingClientRect();
+    let schimbat = false;
+    for (let j = urma ? 1 : 0; j <= pasi; j++) {
+      const cx = de.x + (x - de.x) * j / pasi - r.left;
+      let nou = 0, loc = -1;
+      const inainte = gropi.slice();                    // nivelul zăpezii înainte de a o lua
+      for (let i = 0; i < N; i++) {
+        const dist = Math.abs(i / (N - 1) * r.width - cx);
+        if (dist >= RAZA) continue;
+        const g1 = ADANC * (1 + Math.cos(Math.PI * dist / RAZA)) / 2;   // coboară și urcă treptat
+        // fiecare trecere mai ia din zăpadă, până la fund
+        const adanc = Math.max(gropi[i], Math.min(60, gropi[i] + g1 * .35));
+        if (adanc - gropi[i] > nou) { nou = adanc - gropi[i]; loc = i; }
+        if (adanc > gropi[i]) { gropi[i] = adanc; schimbat = true; }
+      }
+      if (loc >= 0 && nou > 2 && bucati.length < 150) {
+        const liber = Math.max(1, 97 - fata[loc]);
+        const nivel = fata[loc] + liber * Math.tanh(inainte[loc] * 100 / H / liber);
+        const bx = r.left - rc.left + cx, by = r.top - rc.top + nivel / 100 * r.height;
+        for (let k = 0; k < 2; k++) bucati.push({ x: bx, y: by, r: 1.2 + Math.random() * 2.4,
+          vx: (Math.random() - .5) * 90, vy: -35 - Math.random() * 55, t: 1.4, sol: by + 4 });
+      }
+    }
+    urma = { x, y };
+    if (schimbat) deseneaza();
+  }
+  let timp = 0;
+  function acopera(dt) {                                // ninsoarea umple încet gropile
+    timp += dt;
+    if (timp < .1) return;
+    let era = false;
+    for (let i = 0; i < N; i++) if (gropi[i] > 0) { gropi[i] = Math.max(0, gropi[i] - timp * 2); era = true; }
+    timp = 0;
+    if (era) deseneaza();
+  }
+  function sari(dt) {                                   // bulgărașii sar și cad la loc
+    bucati = bucati.filter(b => (b.t -= dt) > 0);        // se sting treptat
+    for (const b of bucati) {
+      if (!(b.vy > 0 && b.y > b.sol)) { b.vy += 520 * dt; b.x += b.vx * dt; b.y += b.vy * dt; }
+      g.globalAlpha = Math.min(1, b.t); g.beginPath(); g.arc(b.x, b.y, b.r, 0, 6.283); g.fill();
+    }
+  }
+  function porneste() { cancelAnimationFrame(raf); t0 = 0; if (vizibil && !document.hidden && !document.documentElement.classList.contains('fara-iarna')) raf = requestAnimationFrame(pas); }
+  addEventListener('DOMContentLoaded', () => {
+    masoara();
+    new IntersectionObserver(e => { vizibil = e[0].isIntersecting; porneste(); }).observe(hero);
+  });
+  // mâna (sau mausul) împrăștie fulgii și îi trage după ea
+  let px = null, py = 0;
+  function atinge(x, y) {
+    if (document.documentElement.classList.contains('fara-iarna')) return;
+    const r = c.getBoundingClientRect(), RAZA = 80;
+    sapa(x, y);
+    x -= r.left; y -= r.top;
+    const mx = px === null ? 0 : x - px, my = px === null ? 0 : y - py;
+    px = x; py = y;
+    for (const f of fulgi) {
+      const dx = f.x - x, dy = f.y - y, d = Math.hypot(dx, dy);
+      if (d > RAZA || !d) continue;
+      const p = 1 - d / RAZA;
+      f.vx = Math.max(-260, Math.min(260, f.vx + (dx / d * 90 + mx * 9) * p));
+      f.vy = Math.max(-260, Math.min(260, f.vy + (dy / d * 90 + my * 9) * p));
+    }
+  }
+  const lasa = () => { px = null; urma = null; };
+  addEventListener('touchstart', e => { lasa(); atinge(e.touches[0].clientX, e.touches[0].clientY); }, { passive:true });
+  addEventListener('touchmove', e => atinge(e.touches[0].clientX, e.touches[0].clientY), { passive:true });
+  addEventListener('touchend', lasa);
+  addEventListener('touchcancel', lasa);
+  addEventListener('mousemove', e => atinge(e.clientX, e.clientY), { passive:true });
+  document.documentElement.addEventListener('mouseleave', lasa);
+  let lat = 0;
+  addEventListener('resize', () => { if (hero.clientWidth !== lat) { lat = hero.clientWidth; masoara(); } });
+  document.addEventListener('visibilitychange', porneste);
+  addEventListener('iarna', porneste);
+})();
+</script>
 </section>
 
 <!-- SERVICES -->
@@ -1222,22 +1688,21 @@ footer {
     <div>
       <div class="section-tag reveal">Servicii</div>
       <h2 class="section-title reveal reveal-delay-1">Ce oferim<br><span>câinelui tău</span></h2>
-      <p class="section-sub reveal reveal-delay-2">Fiecare câine este unic. Adaptăm fiecare plimbare la nevoile, energia și personalitatea lui.</p>
     </div>
     <div class="services-grid">
       <div class="service-card reveal reveal-delay-1">
-        <div class="svc-icon">🦮</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
         <h3>Plimbare individuală</h3>
-        <p>Atenție 100% personalizată. Plimbare în ritmul câinelui, fără distrageri.</p>
+        <p>Ne ocupăm doar de câinele tău și mergem în ritmul lui.</p>
       </div>
       <div class="service-card reveal reveal-delay-2">
-        <div class="svc-icon">🐕‍🦺</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 4.500a3.500 3.500 0 0 1 0 7M18 14c3 .500 4 3 4 6"/></svg></div>
         <h3>Plimbare în grup</h3>
-        <p>Grupuri mici, atent supervizate, pentru socializare și armonie.</p>
+        <p>Câțiva câini care se plimbă împreună. Suntem mereu cu ochii pe ei.</p>
       </div>
       <div class="service-card wide reveal reveal-delay-3">
-        <div class="svc-icon">📸</div>
-        <div><h3>Servicii extra incluse</h3><p>Hrănire și apă, fotografii și video din plimbare — trimise direct pe WhatsApp. Transparență totală cu stăpânul.</p></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.500"/></svg></div>
+        <div><h3>Servicii extra incluse</h3><p>Avem grijă să primească apă și mâncare, iar tu primești pe WhatsApp poze și filmulețe din plimbare.</p></div>
       </div>
     </div>
   </div>
@@ -1249,7 +1714,6 @@ footer {
     <div class="pricing-header">
       <div class="section-tag reveal">Prețuri</div>
       <h2 class="section-title reveal reveal-delay-1">Pachete de <span>plimbări</span></h2>
-      <p class="section-sub reveal reveal-delay-2">Fără costuri ascunse. Alege pachetul potrivit pentru câinele tău.</p>
     </div>
     <div class="packages-scroll-wrapper">
       <div class="packages" id="packagesCarousel">
@@ -1268,10 +1732,10 @@ footer {
               <p class="pkg-sub">Plimbări rapide</p>
               <div class="pkg-divider"></div>
               <ul class="pkg-features">
-                <li data-icon="">Plimbări de 30 min</li>
-                <li data-icon="">Plimbare individuală</li>
-                <li data-icon="">Supraveghere completă</li>
-                <li data-icon="">Apă inclusă</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Plimbări de 30 min</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Plimbare individuală</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.500 7-12 7-12z"/></svg>Apă inclusă</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></svg>Poze & Video incluse</li>
               </ul>
               <div class="pkg-price-area">
                 <div class="pkg-price-badge">
@@ -1299,11 +1763,10 @@ footer {
               <p class="pkg-sub">Plimbări complete</p>
               <div class="pkg-divider"></div>
               <ul class="pkg-features">
-                <li data-icon="">Plimbări de 60 min</li>
-                <li data-icon="">Plimbare individuală/grupuri mici</li>
-                <li data-icon="">Supraveghere completă</li>
-                <li data-icon="">Apă/Hrană inclusă</li>
-                <li data-icon="">Poze & Video incluse</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Plimbări de 60 min</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c3 .5 4 3 4 6"/></svg>Plimbare individuală/grupuri mici</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l2-7h14l2 7zM8 12a4 4 0 0 1 8 0"/></svg>Apă/Hrană inclusă</li>
+                <li><svg class="pkg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></svg>Poze & Video incluse</li>
               </ul>
               <div class="pkg-price-area">
                 <div class="pkg-price-badge">
@@ -1362,17 +1825,21 @@ footer {
 </section>
 <!-- HOW IT WORKS -->
 <section id="how">
+  <span class="how-bila b1" style="animation:bf1 9s ease-in-out infinite" aria-hidden="true"></span>
+  <span class="how-bila b2" style="animation:bf2 11s ease-in-out infinite" aria-hidden="true"></span>
+  <span class="how-bila b3" style="animation:bf1 10s ease-in-out infinite" aria-hidden="true"></span>
+  <span class="how-bila b4" style="animation:bf2 8s ease-in-out infinite" aria-hidden="true"></span>
+  <span class="how-bila b5" style="animation:bf1 11s ease-in-out infinite" aria-hidden="true"></span>
   <div class="how-inner">
     <div class="how-header">
       <div class="section-tag reveal">Procesul</div>
       <h2 class="section-title reveal reveal-delay-1">Cum <span>funcționează</span></h2>
-      <p class="section-sub reveal reveal-delay-2">Simplu, rapid și de încredere. De la primul contact la plimbări regulate.</p>
     </div>
     <div class="steps-row">
-      <div class="step-item reveal reveal-delay-1"><div class="step-num">1</div><h3>Contactează</h3><p>Sună sau scrie pentru a stabili prima întâlnire.</p></div>
-      <div class="step-item reveal reveal-delay-2"><div class="step-num">2</div><h3>Stabilim detalii</h3><p>Nevoile, energia și preferințele câinelui tău.</p></div>
-      <div class="step-item reveal reveal-delay-3"><div class="step-num">3</div><h3>Plimbare de probă</h3><p>Ne cunoaștem și vedem ce i se potrivește cel mai bine.</p></div>
-      <div class="step-item reveal reveal-delay-4"><div class="step-num">4</div><h3>Program stabil</h3><p>Stabilim un program regulat de plimbări.</p></div>
+      <div class="step-item reveal reveal-delay-1"><div class="step-num">1</div><h3>Contactează</h3></div>
+      <div class="step-item reveal reveal-delay-2"><div class="step-num">2</div><h3>Stabilim detalii</h3></div>
+      <div class="step-item reveal reveal-delay-3"><div class="step-num">3</div><h3>Plimbare de probă</h3></div>
+      <div class="step-item reveal reveal-delay-4"><div class="step-num">4</div><h3>Program stabil</h3></div>
     </div>
   </div>
 <div class="os-mobile" style="position:absolute; bottom:-30px; right:40px; pointer-events:none; z-index:10; transform:rotate(15deg); transform-origin:bottom center;">
@@ -1403,35 +1870,22 @@ footer {
 <!-- CONTACT -->
 <section id="contact">
   <div class="contact-inner">
-    <div class="contact-left">
-      <div class="section-tag reveal">Contact</div>
-      <h2 class="section-title reveal reveal-delay-1">Hai să <span>vorbim</span></h2>
-      <p class="section-sub reveal reveal-delay-2">Disponibil în weekend, 08:00 – 21:00. Programarea se face în avans.</p>
-      <div class="contact-items reveal reveal-delay-3">
-        <a href="tel:+37360400898" class="contact-item">
-          <div class="contact-icon"><img src="phone-call.png" class="dogg-img"></div>
-          <div><div class="contact-detail-label">Telefon</div><div class="contact-detail-value">+373 60 400 898</div></div>
-        </a>
-        <a href="mailto:gutovschivictor@gmail.com" class="contact-item">
-          <div class="contact-icon"><img src="envelope.png" class="dogg-img"></div>
-          <div><div class="contact-detail-label">Email</div><div class="contact-detail-value">gutovschivictor@gmail.com</div></div>
-        </a>
-        <a href="https://www.facebook.com/profile.php?id=61579559310786" target="_blank" class="contact-item">
-          <div class="contact-icon"><img src="facebook.png" class="dogg-img"></div>
-          <div><div class="contact-detail-label">Facebook</div><div class="contact-detail-value">Victor Gutovschi</div></div>
-        </a>
-        <div class="contact-item">
-          <div class="contact-icon"><img src="calendar-clock.png" class="dogg-img"></div>
-          <div><div class="contact-detail-label">Program</div><div class="contact-detail-value">Weekend · 08:00 – 21:00</div></div>
-        </div>
-      </div>
-    </div>
-
     <div class="reveal reveal-delay-2">
       <div class="booking-form" id="rezerva">
         <h3>Rezervă o plimbare</h3>
-        <p>Completează formularul și te contactăm în cel mai scurt timp.</p>
+        <div class="pr-bare" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <div id="pr1" hidden>
+          <div class="pr-split">
+            <div class="pr-card">
+              <div class="pr-cap"><button type="button" id="prInapoi" aria-label="Luna trecută">‹</button><strong id="prLuna"></strong><button type="button" id="prInainte" aria-label="Luna următoare">›</button></div>
+              <div class="pr-cal" id="prCal"></div>
+            </div>
+            <div class="pr-card"><div class="pr-cap" style="justify-content:center"><strong>Ora</strong></div><div class="pr-roata" id="prOre" tabindex="0" aria-label="Alege ora"></div></div>
+          </div>
+          <button type="button" class="pr-mare" id="prUrm">Următorul</button>
+        </div>
         <div id="formContent">
+          <button type="button" class="pr-rez" id="prRez"></button>
           <div class="form-row">
             <div class="form-group"><label>Numele tău</label><input type="text" placeholder="Ion Popescu" id="ownerName"></div>
             <div class="form-group"><label>Telefon</label><input type="tel" placeholder="+373 ..." id="phone"></div>
@@ -1442,16 +1896,15 @@ footer {
           </div>
           <div class="form-group">
             <label>Serviciu dorit</label>
-            <select id="service">
-              <option value="">Selectează...</option>
-              <option value="30min">Plimbare 30 min — 60 lei</option>
-              <option value="60min">Plimbare 60 min — 100 lei</option>
-            </select>
+            <div class="durate" id="service" tabindex="-1" role="radiogroup" aria-label="Serviciu dorit">
+              <label class="durata d30"><input type="radio" name="durata" value="30min"><strong>30 min</strong><span>Plimbare rapidă</span><b>60 lei</b></label>
+              <label class="durata d60"><input type="radio" name="durata" value="60min"><em>Popular</em><strong>60 min</strong><span>Plimbare completă</span><b>100 lei</b></label>
+            </div>
           </div>
           <div class="form-group"><label>Mesaj (opțional)</label><textarea placeholder="Spune-ne mai multe despre câinele tău..." id="message"></textarea></div>
           <button class="form-submit" onclick="submitForm()">
   <span id="fs-icon"><svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></span>
-  <span id="fs-text">Trimite cererea</span>
+  <span id="fs-text">Trimite</span>
 
 </button>
         </div>
@@ -1460,69 +1913,72 @@ footer {
             <svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="rgba(255,173,89,.15)"/><circle cx="32" cy="32" r="24" fill="#ffad59"/><polyline points="20,32 28,40 44,24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <h4>Cerere trimisă cu succes!</h4>
-          <p>Te vom contacta în cel mai scurt timp pentru a confirma programarea.</p>
+          <p id="prSumar"></p>
+          <a class="pr-mare" id="prIcs" download="pawo.ics">Adaugă în calendar</a>
+          <button type="button" class="pr-rez" id="prNou">Altă programare</button>
+
         </div>
       </div>
     </div>
   </div>
-  <div class="collar-divider" style="position:absolute; top:-36px; left:0; right:0; line-height:0; pointer-events:none; z-index:10;">
-    <svg width="100%" viewBox="0 0 680 100" xmlns="http://www.w3.org/2000/svg">
-
-  <rect x="0" y="8" width="680" height="28" rx="6" fill="#d4824a"/>
-  <rect x="0" y="13" width="680" height="18" rx="4" fill="#ffad69"/>
-  <rect x="0" y="16" width="680" height="3"  fill="#ffc48a" opacity="1"/>
-
-  <g fill="#c07040c7">
-    <rect x="18"  y="8" width="8" height="28" rx="2"/>
-    <rect x="58"  y="8" width="8" height="28" rx="2"/>
-    <rect x="98"  y="8" width="8" height="28" rx="2"/>
-    <rect x="138" y="8" width="8" height="28" rx="2"/>
-    <rect x="178" y="8" width="8" height="28" rx="2"/>
-    <rect x="218" y="8" width="8" height="28" rx="2"/>
-    <rect x="258" y="8" width="8" height="28" rx="2"/>
-    <rect x="298" y="8" width="8" height="28" rx="2"/>
-    <rect x="338" y="8" width="8" height="28" rx="2"/>
-    <rect x="378" y="8" width="8" height="28" rx="2"/>
-    <rect x="418" y="8" width="8" height="28" rx="2"/>
-    <rect x="458" y="8" width="8" height="28" rx="2"/>
-    <rect x="498" y="8" width="8" height="28" rx="2"/>
-    <rect x="538" y="8" width="8" height="28" rx="2"/>
-    <rect x="578" y="8" width="8" height="28" rx="2"/>
-    <rect x="618" y="8" width="8" height="28" rx="2"/>
-    <rect x="658" y="8" width="8" height="28" rx="2"/>
-  </g>
-
-  <rect x="318" y="4" width="44" height="36" rx="5" fill="#c07040"/>
-  <rect x="322" y="8" width="36" height="28" rx="3" fill="#d4824a"/>
-  <rect x="334" y="0" width="12" height="10" rx="3" fill="#c07040"/>
-  <rect x="336" y="2" width="8" height="7" rx="2" fill="#fff"/>
-
-  <line x1="340" y1="40" x2="340" y2="60" stroke="#c07040" stroke-width="6"/>
-
-  <g transform="translate(340,68)">
-    <polygon points="0,-14 9,-5 14,8 0,16 -14,8 -9,-5" fill="#ffad69" stroke="#c07040" stroke-width="3"/>
-    <polygon points="0,-8 5,-2 8,5 0,9 -8,5 -5,-2" fill="#d4824a"/>
-    <circle cx="0" cy="1" r="3" fill="#ffc48a"/>
-  </g>
-
-</svg>
-</div>
+  <div class="collar-divider" style="position:absolute;top:-24px;left:0;right:0;line-height:0;pointer-events:none;z-index:10">
+    <svg width="100%" height="112" style="overflow:visible;filter:drop-shadow(0 5px 0 rgba(74,44,10,.18))" aria-hidden="true">
+      <defs>
+        <pattern id="tinte" width="64" height="34" y="7" patternUnits="userSpaceOnUse">
+          <circle cx="32" cy="17" r="6" fill="#a4622f"/><circle cx="32" cy="16" r="4.500" fill="#ffe6d2"/><circle cx="30.500" cy="14.500" r="1.500" fill="#fff"/>
+          <circle cx="0" cy="17" r="1.800" fill="#c97435"/><circle cx="64" cy="17" r="1.800" fill="#c97435"/>
+        </pattern>
+      </defs>
+      <rect y="7" width="100%" height="34" fill="#e8924a"/>
+      <rect y="7" width="100%" height="5" fill="#ffc48a"/>
+      <rect y="36" width="100%" height="5" fill="#c97435"/>
+      <path d="M0 16H6000M0 32H6000" stroke="#ffe6d2" stroke-width="2" stroke-dasharray="9 7" stroke-linecap="round"/>
+      <rect y="7" width="100%" height="34" fill="url(#tinte)"/>
+      <svg x="18%" y="0" overflow="visible">
+        <rect x="-30" y="1" width="52" height="46" rx="11" fill="none" stroke="#a4622f" stroke-width="8"/>
+        <rect x="-30" y="1" width="52" height="46" rx="11" fill="none" stroke="#ffe6d2" stroke-width="3"/>
+        <path d="M-28 24H16" stroke="#a4622f" stroke-width="6" stroke-linecap="round"/>
+        <rect x="34" y="4" width="13" height="40" rx="4" fill="#a4622f"/>
+      </svg>
+      <svg x="50%" y="0" overflow="visible">
+        <rect x="-24" y="4" width="48" height="40" rx="9" fill="#a4622f"/>
+        <circle cy="47" r="11" fill="none" stroke="#a4622f" stroke-width="5"/>
+        <circle cy="80" r="25" fill="#ffad69" stroke="#a4622f" stroke-width="4"/>
+        <circle cy="80" r="19" fill="none" stroke="#ffe6d2" stroke-width="2"/>
+        <g fill="#fff"><circle cx="-10" cy="77" r="3.500"/><circle cx="-4" cy="70" r="3.800"/><circle cx="4" cy="70" r="3.800"/><circle cx="10" cy="77" r="3.500"/>
+          <path d="M0 77c5 0 10 8 10 12 0 5-6 3-10 2-4 1-10 3-10-2 0-4 5-12 10-12Z"/></g>
+      </svg>
+    </svg>
+  </div>
 
 
 </section>
 
 <!-- FOOTER -->
+</main>
 <footer>
+  
+  
+  
   <div class="footer-logo">
     <div class="logo-circle" style="width:34px;height:34px;"><img src="logo-câine.png" alt="Logo"></div>
-    Plimbări Câini Chișinău
+    Pawo
   </div>
   <ul class="footer-links">
-    <li><a href="#services">Servicii</a></li>
-    <li><a href="#pricing">Prețuri</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="about.html">FAQ</a></li>
-  </ul>
+    <li class="reveal"><a href="#services">Servicii</a></li>
+    <li class="reveal"><a href="#pricing">Prețuri</a></li>
+    <li class="reveal"><a href="#contact">Contact</a></li>
+    <li class="reveal"><a href="about.html">FAQ</a></li>
+</ul>
+  <div class="footer-program reveal">
+    <span class="fp-dot" aria-hidden="true"></span>
+    <div><strong id="fpStare">Program de weekend</strong><span>Sâmbătă și duminică · 08:00 – 21:00</span></div>
+  </div>
+  <div class="footer-social reveal">
+    <a href="https://www.facebook.com/profile.php?id=61579559310786" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.7.3-1 1-1z"/></svg></a>
+    <a href="tel:+37360400898" aria-label="Telefon +373 60 400 898"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5l3.2.5 1.2 5-2.3 1.6a13 13 0 0 0 5.7 5.7l1.6-2.3 5 1.2.5 3.200c0 2.500-2 4.100-4.200 4.100C9 21.500 2.500 15 2.500 6.700c0-2.200 1.600-4.200 4.100-4.200z"/></svg></a>
+    <a href="mailto:gutovschivictor@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.5l-10 6-10-6V6a1 1 0 0 1 1-1zM2 9l10 6 10-6v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
+  </div>
   <div class="footer-copy">© 2026 Victor Gutovschi · Chișinău</div>
 </footer>
 
@@ -1555,41 +2011,6 @@ function smoothScrollTo(target) {
   var dir = dest > cur ? 'down' : 'up';
   var kick = dir === 'down' ? -28 : 28;
 
-var sections = Array.from(document.querySelectorAll('section, footer'));
-var sectionsInRange = sections.filter(function(s) {
-  var top = s.getBoundingClientRect().top + window.scrollY;
-  var min = Math.min(cur, dest);
-  var max = Math.max(cur, dest);
-  return top > min && top < max;
-}).length;
-
-if (sectionsInRange >= 2) {
-  setTimeout(showWindLines, 500);
-
-  const overlay = document.createElement('div');
-  overlay.style.cssText = `
-    position: fixed;
-    inset: 0;
-    background: white;
-    opacity: 0;
-    pointer-events: none;
-    z-index: 8900;
-  `;
-  document.body.appendChild(overlay);
-
-  setTimeout(() => {
-    overlay.style.transition = 'opacity 1s ease';
-    overlay.style.opacity = '1';
-  }, 20);
-
-  const scrollDur = Math.min(Math.max(dist * 0.55, 650), 1400);
-  setTimeout(() => {
-    overlay.style.transition = 'opacity 0.4s ease';
-    overlay.style.opacity = '0';
-    setTimeout(() => overlay.remove(), 400);
-  }, scrollDur);
-}
-
   runScroll(cur, cur + kick, 200, easeOutExpo, function() {
     var after = window.scrollY;
     var d = Math.abs(dest - after);
@@ -1607,45 +2028,6 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a) {
     smoothScrollTo(href);
   });
 });
-function showWindLines() {
-  const count = 8;
-  for (let i = 0; i < count; i++) {
-const line = document.createElement('div');
-const minGap = 5;
-const slotWidth = (window.innerWidth - minGap) / count;
-const x = i * slotWidth + Math.random() * (slotWidth - minGap);
-const length = 1500 + Math.random() * 80;
-const topPos = window.innerHeight / 2 - length / 2 + (Math.random() - 0.5) * 100;
-const delay = 0;
-const duration = 350 + Math.random() * 5;
-    line.style.cssText = `
-      position: fixed;
-      left: ${x}px;
-      top: ${topPos}px;
-      width: ${13 + Math.random() * 6}px;
-      height: ${length}px;
-      background:rgba(255,255,255,1);
-      border-radius: 2px;
-      pointer-events: none;
-      z-index: 99998;
-      transform: translateY(0);
-      opacity: 0;
-    `;
-    document.body.appendChild(line);
-
-    setTimeout(() => {
-      const start = performance.now();
-requestAnimationFrame(function anim(ts) {
-  const p = Math.min((ts - start) / duration, 1);
-  const wave = Math.sin(p * Math.PI * 6) * 8;
-  const opacity = Math.sin(p * Math.PI) * 1;
-  line.style.transform = `translateY(${wave}px)`;
-  line.style.opacity = opacity;
-  if (p < 1) requestAnimationFrame(anim);
-  else line.remove();
-});    }, delay);
-  }
-}
 function toggleMobileNav() {
   const nav = document.getElementById('mobileNav'), ham = document.getElementById('hamburger');
   nav.classList.toggle('open'); ham.classList.toggle('open');
@@ -1673,9 +2055,28 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileN
   window.addEventListener('mouseup', onEnd);
 })();
 
-document.querySelectorAll('.reveal').forEach(el =>
-  new IntersectionObserver(([e])=>{ if(e.isIntersecting) e.target.classList.add('visible'); },{threshold:.12}).observe(el)
-);
+(function(){
+  // grupează elementele .reveal după părintele lor direct,
+  // ca să apară în cascadă unul după altul, nu toate deodată
+  const groups = new Map();
+  document.querySelectorAll('.reveal').forEach(el => {
+    const parent = el.parentElement;
+    if(!groups.has(parent)) groups.set(parent, []);
+    groups.get(parent).push(el);
+  });
+  groups.forEach(list => list.forEach((el, i) => el.style.setProperty('--rd', `${i * 0.09}s`)));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold:.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
 const _audioCtx = new (window.AudioContext || window.webkitAudioContext)();
 
 function playSubmitSound() {
@@ -1764,6 +2165,7 @@ function playIncorrectSound() {
 }
 
 function submitForm() {
+  if (!window.prData) { playIncorrectSound(); return; }
   const fields = [
     document.getElementById('ownerName'),
     document.getElementById('phone'),
@@ -1790,7 +2192,7 @@ for (const field of fields) {
   const b = document.getElementById('breed').value;
   const s = document.getElementById('service').value;
   const m = document.getElementById('message').value;
-  const text = `Cerere plimbare caine\n-----------------------\nNume: ${n}\nTelefon: ${p}\nCaine: ${d}\nRasa: ${b}\nServiciu: ${s}\nMesaj: ${m || '—'}`;
+  const text = `Cerere plimbare caine\n-----------------------\nNume: ${n}\nTelefon: ${p}\nCaine: ${d}\nRasa: ${b}\nServiciu: ${s}\nMesaj: ${m || '—'}\nData: ${window.prData}`;
 playSubmitSound();
 
 const btn = document.querySelector('.form-submit');
@@ -1799,8 +2201,7 @@ btn.classList.add('sent');
 setTimeout(() => {
   btn.classList.remove('sent');
   window.open(`https://wa.me/37360400898?text=${encodeURIComponent(text)}`, '_blank');
-  document.getElementById('formContent').style.display = 'none';
-  document.getElementById('formSuccess').style.display = 'block';
+    dispatchEvent(new Event('pr-trimis'));
 }, 700);
 }
 
@@ -1850,5 +2251,603 @@ document.querySelectorAll('.os-mobile').forEach(function(el) {
     }, { once: true });
   });
 });</script>
+<script>
+// Traseul punctat dintre etape, calculat din pozițiile cercurilor
+(function () {
+  const row = document.querySelector('.steps-row');
+  if (!row) return;
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('class', 'step-trail');
+  svg.setAttribute('aria-hidden', 'true');
+  row.prepend(svg);
+  // liniile se desenează treptat, când apare etapa la care duc
+  const start = [];                                     // momentul de pornire al fiecărei linii
+  const lin = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const DURATA = 700;
+  function arata(masca, i) {
+    masca.animate([{ strokeDashoffset: 1.01 }, { strokeDashoffset: 0 }],
+      { duration: DURATA, delay: start[i] - performance.now(), easing: 'ease-in-out', fill: 'both' });
+  }
+  function add(tag, attrs, parinte = svg) {
+    const el = document.createElementNS(NS, tag);
+    for (const k in attrs) el.setAttribute(k, attrs[k]);
+    return parinte.appendChild(el);
+  }
+  const masti = [];
+  function porneste() {
+    const items = row.querySelectorAll('.step-item');
+    masti.forEach((masca, i) => {
+      if (start[i] !== undefined || !items[i + 1].classList.contains('visible')) return;
+      start[i] = Math.max(performance.now() + 350, (start[i - 1] || 0) + DURATA * .8);
+      arata(masca, i);
+    });
+  }
+  const urmarire = new MutationObserver(porneste);
+  row.querySelectorAll('.step-item').forEach(el => urmarire.observe(el, { attributes: true, attributeFilter: ['class'] }));
+  function draw() {
+    svg.textContent = '';
+    const vertical = window.matchMedia('(max-width:768px)').matches;
+    const p = [...row.querySelectorAll('.step-item')].map(item => {
+      const n = item.querySelector('.step-num');
+      return { x: item.offsetLeft + n.offsetLeft + n.offsetWidth / 2,
+               y: item.offsetTop + n.offsetTop + n.offsetHeight / 2 };
+    });
+    const items = row.querySelectorAll('.step-item');
+    masti.length = 0;
+    for (let i = 0; i < p.length - 1; i++) {
+      // pe mobil, linia pornește de sub titlu și ajunge deasupra cercului următor
+      const a = vertical ? { x: p[i].x, y: items[i].offsetTop + items[i].offsetHeight + 6 } : p[i], b = vertical ? { x: p[i + 1].x, y: p[i + 1].y - (i === p.length - 2 ? 42 : 30) } : p[i + 1], mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+      const c = vertical ? `${a.x} ${my} ${b.x} ${my}` : `${mx} ${a.y} ${mx} ${b.y}`;
+      const d = `M${a.x} ${a.y} C${c} ${b.x} ${b.y}`;
+      const linie = add('path', { class: 'trail', d });
+      if (lin) continue;
+      const mask = add('mask', { id: 'traseu' + i, maskUnits: 'userSpaceOnUse', x: -100, y: -100, width: row.offsetWidth + 200, height: row.offsetHeight + 200 });
+      const masca = add('path', { d, fill: 'none', stroke: '#fff', 'stroke-width': 8, pathLength: 1, 'stroke-dasharray': '1 2', 'stroke-dashoffset': 1.01 }, mask);
+      linie.setAttribute('mask', `url(#traseu${i})`);
+      masti[i] = masca;
+      if (start[i] !== undefined) arata(masca, i);
+    }
+    porneste();
+  }
+  new ResizeObserver(draw).observe(row);
+  document.fonts.ready.then(draw);
+})();
+</script>
+<script>
+(function () {
+  const box = document.getElementById('service');
+  const radios = box.querySelectorAll('input');
+  const sync = () => { const c = box.querySelector('input:checked'); box.value = c ? c.value : ''; };
+  radios.forEach(r => r.addEventListener('change', sync));
+  sync();
+})();
+</script>
+<script>
+// „Alege pachetul” bifează durata potrivită în formular
+document.querySelectorAll('.pkg-card').forEach(card => {
+  const cta = card.querySelector('.pkg-cta');
+  if (!cta) return;
+  cta.addEventListener('click', () => {
+    const value = card.classList.contains('card-premium') ? '60min' : '30min';
+    const radio = document.querySelector('#service input[value="' + value + '"]');
+    if (!radio) return;
+    radio.checked = true;
+    radio.dispatchEvent(new Event('change'));
+  });
+});
+</script>
+<script>
+// starea programului, după ora din Chișinău
+(function () {
+  const out = document.getElementById('fpStare');
+  function update() {
+    const p = new Intl.DateTimeFormat('en-US', { timeZone:'Europe/Chisinau', weekday:'short', hour:'numeric', hourCycle:'h23' }).formatToParts(new Date());
+    const day = p.find(x => x.type === 'weekday').value, h = +p.find(x => x.type === 'hour').value;
+    const weekend = day === 'Sat' || day === 'Sun', open = weekend && h >= 8 && h < 21;
+    let text = 'Revenim sâmbătă la 08:00';
+    if (open) text = 'Disponibil acum, până la 21:00';
+    else if (weekend && h < 8) text = 'Începem azi la 08:00';
+    else if (day === 'Sat') text = 'Revenim mâine la 08:00';
+    out.textContent = text;
+    out.closest('.footer-program').classList.toggle('deschis', open);
+  }
+  update(); setInterval(update, 60000);
+})();
+</script>
+<style>
+/* tragere elastică la capetele paginii */
+html, body { overscroll-behavior-y:none; }
+/* razele continuă 100px deasupra footerului (42.3px = decalajul la 115deg) */
+footer::after { content:''; display:block; position:absolute; inset:-100px 0 0 0; z-index:-1; border:0; border-radius:0; pointer-events:none; background:#4a2c0a linear-gradient(115deg, transparent 0 82.3px, rgba(255,255,255,.07) 82.3px 122.3px, transparent 122.3px 135.3px, rgba(255,255,255,.07) 135.3px 150.3px, transparent 150.3px); }
+footer::after { background-image:linear-gradient(115deg, transparent 0 82.3px, rgba(255,255,255,.07) 82.3px 122.3px, transparent 122.3px 135.3px, rgba(255,255,255,.07) 135.3px 150.3px, transparent 150.3px), linear-gradient(295deg, rgba(0,0,0,.18) 0 90px, transparent 90px); }
+.pagina::before { content:''; position:absolute; left:0; right:0; bottom:100%; height:100vh; background:var(--hero); }
+/* formular: doar umbra de jos, ca la primul pachet */
+.booking-form { box-shadow:0 8px 0 #c97435, 0 10px 0 rgba(74,44,10,.14); }
+/* meniul original, ușor retușat */
+.mobile-nav-sheet { border-radius:32px 32px 0 0; }
+.mobile-nav-link-icon { width:38px; height:38px; border-radius:13px; }
+.mobile-nav-cta { border-radius:50px; }
+/* butonul cu 2 linii */
+@media (max-width:768px) {
+  .hamburger { display:block; position:relative; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+  .hamburger span, .hamburger.open span { position:absolute; left:10px; width:24px; height:3px; background:#ffad69; }
+  .hamburger span:nth-child(1) { top:16px; transform:none; }
+  .hamburger span:nth-child(2) { display:none; }
+  .hamburger span:nth-child(3) { top:26px; transform:none; }
+  .hamburger.open span:nth-child(1) { top:21px; transform:rotate(45deg); }
+  .hamburger.open span:nth-child(3) { top:21px; transform:rotate(-45deg); }
+}
+/* lumina de pe „Rezervă acum”, mai lentă */
+.btn-primary::before { animation:shineLent 5s ease-in-out infinite; }
+@keyframes shineLent { 0% { left:-40%; opacity:0; } 10% { opacity:.7; } 35% { opacity:.7; } 45%, 100% { left:130%; opacity:0; } }
+@media (prefers-reduced-motion:reduce) { .btn-primary::before { animation:none; opacity:0; } }
+/* lumina difuză: margini moi, albă, ca înainte */
+.btn-primary::before { width:70%; background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 25%, rgba(255,255,255,.85) 50%, rgba(255,255,255,.45) 75%, rgba(255,255,255,0) 100%); }
+@keyframes shineLent { 0% { left:-90%; opacity:0; } 10% { opacity:1; } 40% { opacity:1; } 50%, 100% { left:130%; opacity:0; } }
+/* umbră albă sub „Disponibil în Chișinău” */
+.hero .hero-badge { border:2px solid rgba(255,255,255,.7); box-shadow:0 2px 0 rgba(255,255,255,.7); }
+/* margini ondulate între secțiuni */
+.unda { overflow:visible; position:absolute; left:0; bottom:-1px; width:100%; height:34px; display:block; fill:var(--white); pointer-events:none; z-index:1; }
+/* ninsoare */
+#ninsoare { position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; z-index:1; }
+/* zăpada trece peste săgeată, care rămâne la locul ei */
+.hero .scroll-indicator { z-index:2; }
+.hero .unda, .hero #ninsoare { z-index:3; }
+.hero .unda.spate { z-index:1; }
+</style>
+<script>
+// Tragere: tragi de marginea de sus sau de jos, dai drumul și pagina revine lin
+(function () {
+  const pagina = document.querySelector('.pagina');
+  const MAX = 60;           // cât se poate întinde (px)
+  const DURITATE = 6;       // mai mare = mai greu de tras
+  const REVENIRE = 220;     // durata revenirii (ms)
+  let x = 0, parte = 0, raf = 0;       // parte: 1 = sus, -1 = jos
+  let deget = null, baza = null, sx = 0, sy = 0, start = 0, trage = false, timer = 0;
+
+  const sus = () => window.scrollY <= 0;
+  const jos = () => window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const blocat = () => document.body.style.overflow === 'hidden' || document.querySelector('.qr-overlay.open');
+  const rezistenta = d => MAX * (1 - Math.exp(-d / (MAX * DURITATE)));
+
+  function aplica() {
+    pagina.style.top = x ? (x * parte) + 'px' : '';
+  }
+  function opreste() { cancelAnimationFrame(raf); }
+  function elibereaza() {
+    opreste();
+    if (!x) return;
+    if (matchMedia('(prefers-reduced-motion:reduce)').matches) { x = 0; aplica(); return; }
+    const de = x, t0 = performance.now();
+    raf = requestAnimationFrame(function pas(t) {
+      const p = Math.min(Math.max(t - t0, 0) / REVENIRE, 1);
+      x = de * Math.pow(1 - p, 3);   // revine lin, fără oscilații
+      aplica();
+      if (p < 1) raf = requestAnimationFrame(pas);
+    });
+  }
+
+  /* atingere (telefon): urmărim un singur deget */
+  const gaseste = lista => [...lista].find(t => t.identifier === deget);
+
+  addEventListener('touchstart', e => {
+    if (trage) return;                       // al doilea deget nu schimbă nimic
+    if (e.touches.length > 1) { baza = null; return; }
+    baza = null;
+    if (blocat() || e.target.closest('textarea, .mobile-nav')) return;
+    const t = e.touches[0];
+    deget = t.identifier; sx = t.clientX; sy = baza = t.clientY;
+  }, { passive:true });
+
+  addEventListener('touchmove', e => {
+    if (baza === null) return;
+    if (trage && e.cancelable) e.preventDefault();   // fără zoom sau derulare în timpul tragerii
+    const t = gaseste(e.touches);
+    if (!t) return;
+    const y = t.clientY;
+    if (!trage) {
+      if (Math.abs(t.clientX - sx) > Math.abs(y - sy)) { baza = y; return; }
+      const d = y - baza;
+      if (d > 0 && sus()) parte = 1;
+      else if (d < 0 && jos()) parte = -1;
+      else { baza = y; return; }
+      opreste(); trage = true; start = baza;
+      if (e.cancelable) e.preventDefault();
+    }
+    x = rezistenta(Math.max((y - start) * parte, 0));
+    aplica();
+  }, { passive:false });
+
+  function gata(e) {
+    if (baza === null || gaseste(e.touches)) return;   // degetul urmărit e încă pe ecran
+    const alt = e.touches[0];
+    if (trage && alt) {                      // preia alt deget, fără salt
+      start += alt.clientY - gaseste(e.changedTouches).clientY;
+      deget = alt.identifier;
+      return;
+    }
+    baza = null;
+    if (trage) { trage = false; elibereaza(); }
+  }
+  addEventListener('touchend', gata);
+  addEventListener('touchcancel', gata);
+
+  /* rotița / touchpad (calculator) */
+  let strans = 0;
+  addEventListener('wheel', e => {
+    if (blocat() || e.ctrlKey) return;
+    const dir = e.deltaY < 0 && sus() ? 1 : e.deltaY > 0 && jos() ? -1 : 0;
+    if (!dir) return;
+    if (dir !== parte) { strans = 0; x = 0; aplica(); parte = dir; }
+    opreste();
+    strans = Math.min(strans + Math.abs(e.deltaY) * (e.deltaMode ? 16 : 1) * .6, 600);
+    x = Math.max(x, rezistenta(strans));
+    aplica();
+    clearTimeout(timer);
+    timer = setTimeout(() => { strans = 0; elibereaza(); }, 110);
+  }, { passive:true });
+})();
+</script>
+<style>
+/* zăpadă așezată pe chenare */
+.hero .hero-card::after{clip-path:inset(0 var(--r-lg))}   /* dunga de sus rămâne în colțurile rotunjite */
+.cu-zapada{display:inline-flex;position:relative}
+.qr-btn svg.depunere,.depunere{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3}
+</style>
+<script>
+(function(){
+  const hero = document.getElementById('hero');
+  function formaNoua() {
+    const r = (a, b) => a + Math.random() * (b - a);
+    return { n: r(.7, 1.3), a: r(.18, .34), b: r(.06, .18), p: r(0, 6.283), q: r(0, 6.283) };
+  }
+  const tinte = [...hero.querySelectorAll('.hero-badge, .cu-zapada, .stat-chip, .hero-card, .float-pill'), ...document.querySelectorAll('.qr-btn')].map((el, i) => {
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    el.style.overflow = 'visible';
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'depunere'); svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS(svg.namespaceURI, 'path');
+    p.setAttribute('fill', '#f4f9ff'); p.setAttribute('stroke', '#f4f9ff');
+    p.setAttribute('stroke-linejoin', 'round'); p.setAttribute('stroke-linecap', 'round'); svg.appendChild(p); el.appendChild(svg);
+    return { el, p, urm: formaNoua(), val: [], folosit: true, luat: Array(41).fill(0), xs: [] };
+  });
+  function duna(u, x, W) {                                 // înălțimea dunei în punctul x (0..1)
+    const n = Math.max(1, W / 110) * u.n;
+    return .8 + u.a * Math.sin(x * 6.283 * n + u.p) + u.b * Math.sin(x * 6.283 * n * .55 + u.q);
+  }
+  function neted(v) {
+    for (let k = 0; k < 2; k++)
+      v = v.map((q, i, a) => (a[Math.max(0, i - 2)] + a[Math.max(0, i - 1)] + q + a[Math.min(40, i + 1)] + a[Math.min(40, i + 2)]) / 5);
+    return v;
+  }
+  function ninge() {
+    const d = afisat;
+    for (const t of tinte) {
+      const forma = t.el.classList.contains('cu-zapada') ? t.el.firstElementChild : t.el;
+      const W = forma.offsetWidth, H = forma.offsetHeight;
+      const r = Math.min(parseFloat(getComputedStyle(forma).borderTopLeftRadius) || 0, H / 2, W / 2);
+      const sw = 0;
+      const st = t.p.parentNode.style;                     // aliniere la marginea exterioară
+      st.left = -t.el.clientLeft + 'px'; st.top = -t.el.clientTop + 'px';
+      const qr = t.el.classList.contains('qr-btn');
+      const net = neted(t.luat);
+      const netezit = t.val.length === 41 ? neted(t.val) : [];
+      if (t.luat.every(v => v < .1)) t.folosit = true;
+      else if (t.folosit && t.luat.some(v => v >= 1.7)) { t.urm = formaNoua(); t.folosit = false; }
+      const a = r * (qr ? .04 : .4),                     // QR: acoperă un arc mai larg
+        sus = [], jos = [];
+      for (let i = 0; i <= 40; i++) {
+        const x = a + (W - 2 * a) * i / 40, m = Math.min(x, W - x);
+        const y = m < r ? r - Math.sqrt(r * r - (r - m) * (r - m)) : 0;   // conturul chenarului
+        t.xs[i] = x;
+        const e = Math.pow(Math.max(0, Math.sin(Math.PI * i / 40)), .6);
+        t.p.setAttribute('stroke-width', sw.toFixed(1));   // margini rotunde
+        // unde zăpada lipsește, dunele următoare primesc altă formă
+        if (t.val[i] === undefined || t.luat[i] >= 1.7) t.val[i] = duna(t.urm, i / 40, W);
+        const val = netezit[i] ?? t.val[i];
+        sus.push(x.toFixed(1) + ' ' + (y - sw / 2 - (d * (qr ? 7 : 14) + Math.min(1, d * 3) * 1.5) * e * val * (1 - Math.tanh(net[i] * 1.6))).toFixed(1));
+        jos.unshift(x.toFixed(1) + ' ' + (y - sw / 2).toFixed(1));
+      }
+      // bucăți separate: unde zăpada a fost luată rămâne gol
+      let forme = '', de = 0;
+      // (net = gropile netezite)
+      for (let i = 0; i <= 41; i++) {
+        if (i < 41 && net[i] < 99) continue;
+        if (i - de > 1) forme += 'M' + sus.slice(de, i).concat(jos.slice(41 - i, 41 - de)).join('L') + 'Z';
+        de = i + 1;
+      }
+      t.p.setAttribute('d', d > .01 ? forme : '');
+    }
+  }
+  // degetul sau mouse-ul ia zăpada de pe chenar
+  let urma = null, ultim = 0, ultimBulgare = 0;
+  function ia(cx, cy) {
+    if (document.documentElement.classList.contains('fara-iarna')) return;
+    const acum = performance.now();
+    const de = urma && acum - ultim < 120 ? urma : { x: cx, y: cy };   // urmă continuă
+    const pasi = Math.max(1, Math.ceil(Math.hypot(cx - de.x, cy - de.y) / 8));
+    if (de.x === cx && de.y === cy) for (const t of tinte) t.urm = formaNoua();   // trecere nouă, formă nouă
+    urma = { x: cx, y: cy }; ultim = acum;
+    let schimbat = false;
+    for (const t of tinte) {
+      const forma = t.el.classList.contains('cu-zapada') ? t.el.firstElementChild : t.el;
+      const b = forma.getBoundingClientRect();
+      for (let j = 1; j <= pasi; j++) {
+        const x = de.x + (cx - de.x) * j / pasi - b.left, y = de.y + (cy - de.y) * j / pasi - b.top;
+        if (x < -20 || x > b.width + 20 || y < -26 || y > 16) continue;
+        t.xs.forEach((xi, i) => {
+          const dist = Math.abs(xi - x);
+          if (dist >= 24 || t.luat[i] >= 2.4) return;
+          const cat = (1 + Math.cos(Math.PI * dist / 24)) / 2 * .35;
+          t.luat[i] = Math.min(2.4, t.luat[i] + cat);
+          // și o porțiune abia atinsă se reface altfel
+          if (t.val[i] !== undefined) t.val[i] += (duna(t.urm, i / 40, b.width) - t.val[i]) * Math.min(1, cat * 2);   // puțin câte puțin
+          schimbat = true;
+        });
+      }
+    }
+    if (schimbat) { ninge(); if (parseFloat(hero.style.getPropertyValue('--depus')) > .05) bulgarasi(cx, cy); }
+  }
+  function bulgarasi(x, y) {
+    if (performance.now() - ultimBulgare < 90) return;    // mai rari
+    ultimBulgare = performance.now();                              // aceeași săritură și cădere ca la troian
+    for (let k = 0; k < 2; k++) {
+      const b = document.createElement('i'), d = 2.4 + Math.random() * 4.8;
+      b.style.cssText = `position:fixed;left:${x}px;top:${y}px;width:${d}px;height:${d}px;border-radius:50%;background:#fff;pointer-events:none;z-index:200`;
+      document.body.appendChild(b);
+      const vx = (Math.random() - .5) * 90, vy = -35 - Math.random() * 55;
+      const cadru = Array.from({ length: 12 }, (_, i) => { const q = i * .05;
+        return { transform: `translate(${vx * q}px,${vy * q + 260 * q * q}px)`, opacity: 1 - i / 11 }; });                  // se sting lin până la zero
+      b.animate(cadru, { duration: 1100 }).onfinish = () => b.remove();
+    }
+  }
+  addEventListener('mousemove', e => ia(e.clientX, e.clientY), { passive: true });
+  for (const ev of ['touchstart', 'touchmove'])
+    addEventListener(ev, e => ia(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+  // la apăsarea pe „Rezervă acum” cade toată zăpada de pe buton
+  const rez = hero.querySelector('.cu-zapada > a');
+  function scutura(t, buton) {                              // toată zăpada de pe buton cade
+    const b = buton.getBoundingClientRect();
+      const n = buton.classList.contains('qr-btn') ? 5 : 9;
+      for (let i = 0; i < n; i++) {
+        const c = document.createElement('i'), d = 3 + Math.random() * 7;
+        const x = b.left + scrollX + b.width * (i + Math.random()) / n, y = b.top + scrollY - 3 - Math.random() * 8 * afisat;
+        c.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:${d}px;height:${d}px;border-radius:50%;background:#f4f9ff;pointer-events:none;z-index:200`;
+        document.body.appendChild(c);
+        c.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${(Math.random() - .5) * 40}px,${60 + Math.random() * 60}px)`, opacity: 0 }],
+          { duration: 700 + Math.random() * 500, easing: 'cubic-bezier(.5,0,1,.6)', fill: 'forwards' }).onfinish = () => c.remove();
+      }
+      t.luat.fill(2.4); ninge();
+  }
+  rez.addEventListener('click', e => {
+    if (afisat <= .02 || document.documentElement.classList.contains('fara-iarna')) return;
+    scutura(tinte.find(x => x.el === rez.parentNode), rez);
+    e.preventDefault();                                     // derulează după ce se vede căderea
+    setTimeout(() => document.getElementById('rezerva').scrollIntoView({ behavior: 'smooth' }), 600);
+  });
+  // butonul QR: întâi cade zăpada, apoi se deschide codul
+  let lasa = false;
+  addEventListener('click', e => {
+    const qr = e.target.closest('.qr-btn');
+    if (!qr || lasa || afisat <= .02 || document.documentElement.classList.contains('fara-iarna')) return;
+    const t = tinte.find(x => x.el === qr);
+    if (!t || Math.min(...t.luat) >= 1.7) return;           // deja scuturat
+    e.preventDefault(); e.stopImmediatePropagation();
+    scutura(t, qr);
+    setTimeout(() => { lasa = true; qr.click(); lasa = false; }, 600);
+  }, true);
+  let inainte = 0, afisat = 0;
+  requestAnimationFrame(function cadru(t0) {
+    const dt = Math.min(.05, (t0 - inainte) / 1000); inainte = t0;
+    const tinta = parseFloat(hero.style.getPropertyValue('--depus')) || 0;
+    afisat += (tinta - afisat) * Math.min(1, dt * 1.5);   // creștere lină, fără salturi
+    for (const t of tinte) t.luat = t.luat.map(v => Math.max(0, v - .09 * dt));
+    ninge();
+    requestAnimationFrame(cadru);
+  });
+})();
+</script>
+<style>
+/* fără pata albastră la apăsare */
+*{-webkit-tap-highlight-color:transparent}
+a,button,[onclick],[role="button"],summary,label{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+a:focus:not(:focus-visible),button:focus:not(:focus-visible),[onclick]:focus:not(:focus-visible){outline:none}
+</style>
+<style>
+/* carduri „Ce oferim” identice ca stil cu chenarul de programare */
+#services .service-card,#services .service-card:hover{isolation:isolate;background:#ffad69;border:4px solid #ffad69;border-radius:26px;box-shadow:0 8px 0 #c97435,0 10px 0 rgba(74,44,10,.14)}
+#services .service-card::before{content:'';position:absolute;inset:9px;border:2px dashed rgba(255,255,255,.55);border-radius:18px;pointer-events:none;z-index:-1}
+#services .service-card h3,#services .service-card p{color:#fff}
+#services .svc-icon,#services .service-card:hover .svc-icon{background:#fff}
+</style>
+<style>
+/* comutatorul de iarnă */
+.nav-links{margin-left:auto}
+.iarna-switch{flex:none;width:56px;height:30px;margin-left:.75rem;padding:3px;border:0;border-radius:30px;background:#d9d2cc;cursor:pointer;transition:background .25s}
+.iarna-switch[aria-checked="true"]{background:#ffad69}
+.iarna-knob{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .25s}
+.iarna-switch[aria-checked="true"] .iarna-knob{transform:translateX(26px)}
+.iarna-knob svg{width:19px;height:19px;fill:none;stroke:#8a8079;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.iarna-switch[aria-checked="true"] svg{stroke:#e8924a}
+.iarna-switch:focus-visible{outline:3px solid #c97435;outline-offset:2px}
+@media (max-width:768px){
+  .mobile-nav-sheet .iarna-switch{position:absolute;top:12px;right:22px;margin:0}
+  .mobile-nav-sheet .mobile-nav-handle{padding:24px 0}
+}
+/* fulgul se transformă într-o lăbuță când iarna e oprită */
+.iarna-knob .ic-fulg,.iarna-knob .ic-laba{transform-origin:12px 12px;transition:transform .45s cubic-bezier(.34,1.56,.64,1),opacity .3s}
+.iarna-knob .ic-laba{fill:#8a8079;stroke:none}
+.iarna-switch[aria-checked="true"] .ic-laba{opacity:0;transform:rotate(-120deg) scale(.2)}
+.iarna-switch[aria-checked="false"] .ic-fulg{opacity:0;transform:rotate(120deg) scale(.2)}
+@media (prefers-reduced-motion:reduce){.iarna-knob .ic-fulg,.iarna-knob .ic-laba{transition:none}}
+/* tematica oprită */
+.fara-iarna .hero .unda,.fara-iarna #ninsoare,.fara-iarna .lopata-iarna,.fara-iarna .depunere{display:none!important}
+</style>
+<script>
+(function(){
+  const root = document.documentElement, b = document.getElementById('iarnaSwitch');
+  const arata = () => b.setAttribute('aria-checked', !root.classList.contains('fara-iarna'));
+  arata();
+  // pe telefon comutatorul stă în colțul meniului cu 2 linii, pe calculator în bara de sus
+  const mic = matchMedia('(max-width:768px)');
+  const aseaza = () => mic.matches
+    ? document.getElementById('mobileNavSheet').appendChild(b)
+    : document.getElementById('hamburger').before(b);
+  aseaza();
+  mic.addEventListener('change', aseaza);
+  b.addEventListener('click', () => {
+    const off = root.classList.toggle('fara-iarna');
+    try { localStorage.setItem('iarna', off ? 'off' : 'on'); } catch (e) {}
+    arata();
+    dispatchEvent(new Event('iarna'));
+  });
+})();
+</script>
+<style>
+/* footer pe ecrane mari */
+@media (min-width:1024px){
+  body footer{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;gap:1.8rem 2rem;padding:4.4rem max(3.5rem,calc((100% - 1200px)/2)) 1.8rem!important;text-align:left}
+  body footer .footer-logo{display:flex!important;align-items:center;gap:.7rem;justify-self:start;margin:0;font-size:1.8rem;font-weight:900;color:#fff}
+  body footer .footer-logo .logo-circle{display:flex!important;width:52px!important;height:52px!important}
+  body footer .footer-links{display:flex!important;justify-self:center;gap:.6rem;margin:0;padding:0;list-style:none}
+  body footer .footer-links a{display:block;padding:.6rem 1.1rem;border-radius:30px;color:#fff;font-size:1rem;font-weight:700;text-decoration:none;opacity:1}
+  body footer .footer-links a:hover{background:rgba(255,173,105,.18);color:#ffad69}
+  body footer .footer-program{display:flex!important;justify-self:end;margin:0;padding:.8rem 1.3rem;border:2px dashed rgba(255,173,89,.45);border-radius:18px;font-size:1rem}
+  body footer .footer-copy{grid-column:1/3;grid-row:2;margin:0;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14);font-size:.9rem;align-self:stretch}
+  body footer .footer-social{grid-column:3;grid-row:2;display:flex;justify-content:flex-end;align-self:stretch;margin:0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14)}
+  body footer .footer-copy{display:flex;align-items:center;margin-right:-2rem}
+}
+</style>
+<style>
+/* programare în pași: calendar, ora, detalii */
+.pr-bare{display:flex;gap:6px;margin:0 0 14px}.pr-bare i{flex:1;height:5px;border-radius:5px;background:rgba(255,255,255,.35)}.pr-bare i.on{background:#fff}
+.pr-split{display:grid;grid-template-columns:1fr 84px;gap:8px}
+.pr-card{background:#fff;border-radius:20px;padding:8px;color:#4a2c0a;min-width:0}
+.pr-cap{font-size:.85rem;white-space:nowrap;display:flex;justify-content:space-between;align-items:center;height:36px}
+.pr-cap button{width:30px;height:30px;flex:none;border:0;border-radius:50%;background:#ffad69;color:#fff;font-size:20px;cursor:pointer}
+.pr-cap button:disabled{opacity:.35}
+.pr-cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:2px}
+.pr-cal small{font-size:.65rem;opacity:.5;padding:4px 0}
+.pr-cal button{aspect-ratio:1;border:0;background:none;border-radius:11px;font-family:inherit;font-weight:700;font-size:.85rem;color:#4a2c0a;padding:0;cursor:pointer;transition:transform .2s,background .2s}
+.pr-cal button:disabled{opacity:.25;cursor:default}
+.pr-cal button[aria-pressed=true]{background:#c97435;color:#fff;transform:scale(1.08)}
+.pr-roata{height:220px;overflow-y:auto;scroll-snap-type:y mandatory;padding:88px 0;box-sizing:border-box;scrollbar-width:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='44'%3E%3Crect width='68' height='44' rx='14' fill='%23ffe6d2'/%3E%3C/svg%3E") no-repeat center 88px;border-radius:14px}
+.pr-roata{-webkit-mask-image:linear-gradient(transparent 0,#000 40%,#000 60%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 40%,#000 60%,transparent 100%)}
+.pr-roata button{transition:opacity .25s,font-size .25s;display:block;width:100%;height:44px;scroll-snap-align:center;border:0;background:none;font-family:inherit;font-weight:800;font-size:1.1rem;color:#4a2c0a;opacity:.55;cursor:pointer}
+.pr-roata button.ales{opacity:1;font-size:1.3rem}
+.pr-mare{display:block;width:100%;box-sizing:border-box;margin-top:12px;padding:15px;border:0;border-radius:50px;background:#fff;color:#c97435;font-family:inherit;font-weight:800;font-size:1rem;text-align:center;text-decoration:none;box-shadow:0 5px 0 #c97435;cursor:pointer}
+.pr-rez{display:block;margin:0 auto 14px;padding:8px 16px;border:0;border-radius:30px;background:rgba(255,255,255,.22);color:inherit;font-family:inherit;font-weight:800;font-size:.9rem;cursor:pointer}
+#prSumar{font-weight:800;margin:8px 0}
+#pr1 .form-submit{margin-top:18px}
+#prNou{margin:18px auto 0}
+</style>
+<script>
+(function(){
+  const OCUPAT = [];              // ore ocupate puse manual, ex: ['2027-01-09 10:00']
+  const $ = id => document.getElementById(id), doi = n => String(n).padStart(2,'0');
+  const cheie = d => d.getFullYear()+'-'+doi(d.getMonth()+1)+'-'+doi(d.getDate());
+  const citeste = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+  const scrie = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  let audio;
+  function clic(f){
+    try { audio = audio || new (window.AudioContext||window.webkitAudioContext)(); audio.resume();
+      const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+      o.frequency.value = f; g.gain.setValueAtTime(.08,t); g.gain.exponentialRampToValueAtTime(.001,t+.05);
+      o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t+.06); } catch (e) {}
+  }
+  const durata = () => $('service').value === '60min' ? 60 : 30;
+  const minute = h => +h.slice(0,2)*60 + +h.slice(3,5);
+  const ocupat = (zk,m,d) => OCUPAT.concat(citeste('pawo-ocupat')||[]).some(x => {
+    const [data, rest] = x.split(' '), [h, len] = rest.split('/');
+    return data === zk && m < minute(h) + (+len||60) && m + d > minute(h); });
+  const ore = z => { const l = [], d = durata();
+    for (let m = 480; m + d <= 1260; m += d)
+      if (new Date(z).setHours(0,m) > Date.now()+3*36e5 && !ocupat(cheie(z),m,d)) l.push(doi(Math.floor(m/60))+':'+doi(m%60));
+    return l; };
+  const liber = d => d.getDay()%6 === 0 && ore(d).length > 0;       // doar weekend
+  let prima = new Date(); prima.setHours(0,0,0,0);
+  while (!liber(prima)) prima.setDate(prima.getDate()+1);
+  let zi = new Date(prima), ora = '', luna = new Date(zi.getFullYear(), zi.getMonth(), 1);
+
+  function calendar(){
+    $('prLuna').textContent = luna.toLocaleDateString('ro-RO',{month:'long',year:'numeric'});
+    $('prInapoi').disabled = luna <= new Date();
+    const c = $('prCal');
+    c.innerHTML = ['L','M','M','J','V','S','D'].map(z=>'<small>'+z+'</small>').join('') + '<span></span>'.repeat((luna.getDay()+6)%7);
+    for (let i = 1; i <= new Date(luna.getFullYear(), luna.getMonth()+1, 0).getDate(); i++) {
+      const d = new Date(luna.getFullYear(), luna.getMonth(), i), b = document.createElement('button');
+      b.type = 'button'; b.textContent = i; b.disabled = !liber(d);
+      b.setAttribute('aria-pressed', cheie(d) === cheie(zi));
+      b.onclick = () => { zi = d; clic(880); calendar(); roata(); };
+      c.appendChild(b);
+    }
+  }
+  const marcheaza = () => {
+    window.prData = ora ? zi.toLocaleDateString('ro-RO',{weekday:'long',day:'numeric',month:'long'})+', '+ora : '';
+    [...$('prOre').children].forEach(b => b.classList.toggle('ales', b.textContent === ora));
+  };
+  function roata(){
+    const r = $('prOre'), l = ore(zi);
+    r.replaceChildren(...l.map((h,i) => { const b = document.createElement('button'); b.type='button'; b.textContent=h;
+      b.onclick = () => r.scrollTo({top:i*44, behavior:'smooth'}); return b; }));
+    ora = l[0] || ''; r.scrollTop = 0; marcheaza();
+  }
+  $('prOre').addEventListener('scroll', () => {
+    const b = $('prOre').children[Math.round($('prOre').scrollTop/44)];
+    if (b && b.textContent !== ora) { ora = b.textContent; marcheaza(); clic(1300); }
+  }, {passive:true});
+  // chenarul trece lin de la înălțimea veche la cea nouă
+  let anim;
+  function pas(n){
+    const cutie = $('rezerva'), inainte = cutie.getBoundingClientRect().height;
+    if (anim) anim.cancel();
+    arataPas(n);
+    const dupa = cutie.getBoundingClientRect().height;
+    if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    cutie.style.overflow = 'hidden';
+    const a = anim = cutie.animate([{height: inainte+'px'}, {height: dupa+'px'}], {duration: 450, easing: 'cubic-bezier(.3,.7,.2,1)'});
+    a.onfinish = () => { cutie.style.overflow = ''; };
+    const nou = n === 1 ? $('formContent') : n === 2 ? $('pr1') : $('formSuccess');
+    nou.animate([{opacity: 0, transform: 'translateY(10px)'}, {opacity: 1, transform: 'none'}], {duration: 350, delay: 80, fill: 'backwards'});
+  }
+  function arataPas(n){
+    $('formContent').hidden = n !== 1; $('pr1').hidden = n !== 2; $('formSuccess').style.display = n === 3 ? 'block' : 'none';
+    document.querySelectorAll('.pr-bare i').forEach((e,i) => e.classList.toggle('on', i < n));
+  }
+  $('prInapoi').onclick = () => { luna.setMonth(luna.getMonth()-1); clic(660); calendar(); };
+  $('prInainte').onclick = () => { luna.setMonth(luna.getMonth()+1); clic(660); calendar(); };
+  const trimite = document.querySelector('.form-submit');
+  $('prUrm').before($('prRez'));
+  $('pr1').prepend($('prRez'));
+  $('prUrm').replaceWith(trimite);
+  const urm = document.createElement('button');
+  urm.type = 'button'; urm.id = 'prUrm'; urm.className = 'pr-mare'; urm.textContent = 'Următorul';
+  $('formContent').appendChild(urm);
+  urm.onclick = () => {
+    const gol = ['ownerName','phone','dogName','service'].map($).find(c => !c.value.trim());
+    if (gol) { playIncorrectSound(); gol.focus(); gol.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+    while (!liber(zi)) zi.setDate(zi.getDate()+1);
+    luna = new Date(zi.getFullYear(), zi.getMonth(), 1);
+    $('prRez').textContent = '‹ Înapoi · plimbare de ' + durata() + ' min';
+    clic(880); pas(2); calendar(); roata();
+  };
+  $('prRez').onclick = () => { clic(660); pas(1); };
+  // datele clientului se completează singure data viitoare
+  const campuri = ['ownerName','phone','dogName','breed'];
+  Object.entries(citeste('pawo-client')||{}).forEach(([k,v]) => { if ($(k)) $(k).value = v; });
+  addEventListener('pr-trimis', () => {
+    scrie('pawo-client', Object.fromEntries(campuri.map(k => [k,$(k).value])));
+    scrie('pawo-ocupat', (citeste('pawo-ocupat')||[]).concat(cheie(zi)+' '+ora+'/'+durata()));
+    const start = new Date(zi); start.setHours(...ora.split(':'));
+    const f = d => d.toISOString().replace(/[-:]|\.\d{3}/g,'');
+    $('prIcs').href = 'data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pawo//RO','BEGIN:VEVENT','UID:'+Date.now()+'@pawo','DTSTAMP:'+f(new Date()),'DTSTART:'+f(start),'DTEND:'+f(new Date(+start+durata()*6e4)),'SUMMARY:Plimbare Pawo','END:VEVENT','END:VCALENDAR'].join('\r\n'));
+    $('prSumar').textContent = window.prData+' · '+durata()+' min · '+(durata()===60?100:60)+' lei';
+    pas(3);
+  });
+  $('prNou').onclick = () => { zi = new Date(prima); calendar(); roata(); pas(1); };
+  calendar(); roata();
+})();
+</script>
 </body>
 </html>
